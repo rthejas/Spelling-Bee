@@ -5292,11 +5292,13 @@
   function next(){const e=current();if(!e||!hasAttempt(mode,e.number))return;if(index<words.length-1){index++;render();}else if(mode==='practice'&&!reviewMode){finishRoundAwards();startPracticeQuiz();}else if(tier==='Infinity'){finishRoundAwards();$('audio-status').textContent='🎉 Infinity complete! You have reached all 450 words in this random round.';$('next').disabled=true;}else{finishRoundAwards();$('audio-status').textContent='You reached the end of this list. Reset or review missed words to continue.';}}
   function move(delta){index=Math.max(0,Math.min(words.length-1,index+delta));render();}
   function reset(){quizActive=false;if(reviewMode){reviewMode=false;words=levelWords(tier);}index=0;reveal=false;quizAnswers={};quizQuestions=[];clearAttempts(mode);saveModeState(mode);updateStats();render();}
-  function requestSwitch(kind,value,trigger){pendingSwitch={kind,value};switchReturnFocus=trigger;const overlay=$('switch-confirm-overlay');overlay.classList.remove('hidden');overlay.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('switch-cancel').focus();}
+  function openConfirmDialog(title,message,acceptLabel,kind,value,trigger){pendingSwitch={kind,value};switchReturnFocus=trigger;$('switch-confirm-title').textContent=title;$('switch-confirm-message').textContent=message;$('switch-accept').textContent=acceptLabel;const overlay=$('switch-confirm-overlay');overlay.classList.remove('hidden');overlay.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('switch-cancel').focus();}
+  function requestSwitch(kind,value,trigger){openConfirmDialog('Are you sure?','Switching will clear your current round answers for both modes.','Yes, switch',kind,value,trigger);}
+  function requestFullReset(trigger){openConfirmDialog('Reset all progress?','This will erase your saved Spelling Bee progress, Honeygems, achievements, and cosmetics on this device. This cannot be undone.','Reset everything','reset',null,trigger);}
   function closeSwitchDialog(){const overlay=$('switch-confirm-overlay');overlay.classList.add('hidden');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';pendingSwitch=null;if(switchReturnFocus&&document.contains(switchReturnFocus))switchReturnFocus.focus();switchReturnFocus=null;}
   let pendingSwitch=null,switchReturnFocus=null;
   $('switch-cancel').addEventListener('click',closeSwitchDialog);
-  $('switch-accept').addEventListener('click',()=>{const request=pendingSwitch;if(!request)return;closeSwitchDialog();if(request.kind==='tier')setTier(request.value);else if(request.kind==='mode')setMode(request.value);});
+  $('switch-accept').addEventListener('click',()=>{const request=pendingSwitch;if(!request)return;closeSwitchDialog();if(request.kind==='tier')setTier(request.value);else if(request.kind==='mode')setMode(request.value);else if(request.kind==='reset'){try{localStorage.removeItem(STORE_KEY);}catch(e){}location.reload();}});
   $('switch-confirm-overlay').addEventListener('click',e=>{if(e.target===$('switch-confirm-overlay'))closeSwitchDialog();});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('switch-confirm-overlay').classList.contains('hidden'))closeSwitchDialog();});
   $('tier-controls').addEventListener('click',e=>{const b=e.target.closest('[data-tier]');if(!b)return;const nextTier=b.dataset.tier;if(nextTier===tier)return;requestSwitch('tier',nextTier,b);});
@@ -5359,7 +5361,7 @@
   $('webport-save').addEventListener('click',()=>{saveHive();try{localStorage.setItem(STORE_KEY,JSON.stringify(hiveState));toast('💾 Progress saved on this device!');}catch(e){toast('Unable to save progress in this browser.');}});
   $('webport-fullscreen').addEventListener('click',async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen();$('webport-fullscreen').textContent='⛶ Exit fullscreen';}else{await document.exitFullscreen();$('webport-fullscreen').textContent='⛶ Fullscreen';}}catch(e){toast('Fullscreen is not available in this browser.');}});
   document.addEventListener('fullscreenchange',()=>{$('webport-fullscreen').textContent=document.fullscreenElement?'⛶ Exit fullscreen':'⛶ Fullscreen';});
-  $('webport-reset').addEventListener('click',()=>{if(!confirm('Reset all saved Spelling Bee progress, Honeygems, achievements, and cosmetics on this device? This cannot be undone.'))return;try{localStorage.removeItem(STORE_KEY);}catch(e){}location.reload();});
+  $('webport-reset').addEventListener('click',e=>requestFullReset(e.currentTarget));
   webportCopy.textContent='Your words and saved hive data are ready.';
   clearInterval(webportTicker);webportProgress=100;webportFill.style.width='100%';webportPercent.textContent='100%';
   setTimeout(()=>webportLoader.classList.add('done'),350);
