@@ -44,6 +44,7 @@
     .switch-confirm-overlay{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:20px;background:rgba(46,34,8,.58);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
     .switch-confirm-dialog{width:min(100%,420px);padding:26px 24px 22px;border:2px solid #e4b62e;border-radius:22px;background:linear-gradient(180deg,#fffdf5 0%,#fff4cf 100%);box-shadow:0 24px 80px rgba(48,34,3,.32);text-align:center;animation:confirm-pop .18s ease-out}
     .switch-confirm-bee{font-size:38px;line-height:1;margin-bottom:10px}.switch-confirm-dialog h2{font-size:23px;margin:0 0 9px;color:#5b3d00}.switch-confirm-dialog p{font-size:16px;font-weight:650;color:#79602a;margin:0 0 22px;overflow-wrap:anywhere}
+    .reset-confirm-choice{display:flex;align-items:center;justify-content:center;gap:9px;margin:-7px 0 17px;color:#654b13;font-size:14px;font-weight:700;cursor:pointer}.reset-confirm-choice input{width:17px;height:17px;accent-color:#b77b00;cursor:pointer}
     .switch-confirm-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.switch-confirm-actions .btn{min-width:145px}.switch-confirm-actions .btn.primary{background:#c68b00;border-color:#c68b00}.switch-confirm-actions .btn.primary:hover:not(:disabled){background:#9a6900}
     @keyframes confirm-pop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
     @media(max-width:420px){.switch-confirm-dialog{padding:23px 17px 18px}.switch-confirm-actions{display:grid;grid-template-columns:1fr}.switch-confirm-actions .btn{width:100%}}
@@ -76,6 +77,7 @@
     <div class="switch-confirm-bee" aria-hidden="true">🐝</div>
     <h2 id="switch-confirm-title">Are you sure?</h2>
     <p id="switch-confirm-message">You will lozzz are your progezzzzz</p>
+    <label id="reset-confirm-choice" class="reset-confirm-choice hidden"><input type="checkbox" id="dont-ask-reset"> Don’t ask me again</label>
     <div class="switch-confirm-actions">
       <button class="btn" type="button" id="switch-cancel">Cancel</button>
       <button class="btn primary" type="button" id="switch-accept">Yes, switch</button>
@@ -5292,13 +5294,15 @@
   function next(){const e=current();if(!e||!hasAttempt(mode,e.number))return;if(index<words.length-1){index++;render();}else if(mode==='practice'&&!reviewMode){finishRoundAwards();startPracticeQuiz();}else if(tier==='Infinity'){finishRoundAwards();$('audio-status').textContent='🎉 Infinity complete! You have reached all 450 words in this random round.';$('next').disabled=true;}else{finishRoundAwards();$('audio-status').textContent='You reached the end of this list. Reset or review missed words to continue.';}}
   function move(delta){index=Math.max(0,Math.min(words.length-1,index+delta));render();}
   function reset(){quizActive=false;if(reviewMode){reviewMode=false;words=levelWords(tier);}index=0;reveal=false;quizAnswers={};quizQuestions=[];clearAttempts(mode);saveModeState(mode);updateStats();render();}
-  function openConfirmDialog(title,message,acceptLabel,kind,value,trigger){pendingSwitch={kind,value};switchReturnFocus=trigger;$('switch-confirm-title').textContent=title;$('switch-confirm-message').textContent=message;$('switch-accept').textContent=acceptLabel;const overlay=$('switch-confirm-overlay');overlay.classList.remove('hidden');overlay.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('switch-cancel').focus();}
+  const RESET_CONFIRM_PREF='spellingBeeSkipResetConfirmV1';
+  function performFullReset(){try{localStorage.removeItem(STORE_KEY);}catch(e){}location.reload();}
+  function openConfirmDialog(title,message,acceptLabel,kind,value,trigger){pendingSwitch={kind,value};switchReturnFocus=trigger;$('switch-confirm-title').textContent=title;$('switch-confirm-message').textContent=message;$('switch-accept').textContent=acceptLabel;$('reset-confirm-choice').classList.toggle('hidden',kind!=='reset');$('dont-ask-reset').checked=false;const overlay=$('switch-confirm-overlay');overlay.classList.remove('hidden');overlay.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('switch-cancel').focus();}
   function requestSwitch(kind,value,trigger){openConfirmDialog('Are you sure?','Switching will clear your current round answers for both modes.','Yes, switch',kind,value,trigger);}
-  function requestFullReset(trigger){openConfirmDialog('Reset all progress?','This will erase your saved Spelling Bee progress, Honeygems, achievements, and cosmetics on this device. This cannot be undone.','Reset everything','reset',null,trigger);}
+  function requestFullReset(trigger){try{if(localStorage.getItem(RESET_CONFIRM_PREF)==='1'){performFullReset();return;}}catch(e){}openConfirmDialog('Reset all progress?','This will erase your saved Spelling Bee progress, Honeygems, achievements, and cosmetics on this device. This cannot be undone.','Reset everything','reset',null,trigger);}
   function closeSwitchDialog(){const overlay=$('switch-confirm-overlay');overlay.classList.add('hidden');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';pendingSwitch=null;if(switchReturnFocus&&document.contains(switchReturnFocus))switchReturnFocus.focus();switchReturnFocus=null;}
   let pendingSwitch=null,switchReturnFocus=null;
   $('switch-cancel').addEventListener('click',closeSwitchDialog);
-  $('switch-accept').addEventListener('click',()=>{const request=pendingSwitch;if(!request)return;closeSwitchDialog();if(request.kind==='tier')setTier(request.value);else if(request.kind==='mode')setMode(request.value);else if(request.kind==='reset'){try{localStorage.removeItem(STORE_KEY);}catch(e){}location.reload();}});
+  $('switch-accept').addEventListener('click',()=>{const request=pendingSwitch;if(!request)return;if(request.kind==='reset'&&$('dont-ask-reset').checked){try{localStorage.setItem(RESET_CONFIRM_PREF,'1');}catch(e){}}closeSwitchDialog();if(request.kind==='tier')setTier(request.value);else if(request.kind==='mode')setMode(request.value);else if(request.kind==='reset')performFullReset();});
   $('switch-confirm-overlay').addEventListener('click',e=>{if(e.target===$('switch-confirm-overlay'))closeSwitchDialog();});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('switch-confirm-overlay').classList.contains('hidden'))closeSwitchDialog();});
   $('tier-controls').addEventListener('click',e=>{const b=e.target.closest('[data-tier]');if(!b)return;const nextTier=b.dataset.tier;if(nextTier===tier)return;requestSwitch('tier',nextTier,b);});
