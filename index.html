@@ -54,10 +54,14 @@
   .shop-category{margin-top:18px}.shop-category:first-child{margin-top:8px}.shop-category-heading{margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}.shop-category-heading h3{margin:0 0 4px;font-size:16px;color:var(--text)}.shop-category-heading p{margin:0;color:var(--muted);font-size:13px}.shop-category-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.shop-category .shop-item{min-width:0}@media(max-width:620px){.shop-category-items{grid-template-columns:1fr}}
 
     .header-actions{display:flex;justify-content:flex-end;align-items:center;gap:9px;margin-top:16px;flex-wrap:wrap}.header-actions .btn{background:#fff7dc;color:#684600;border-color:#fff0bd;font-weight:850}.account-overlay{position:fixed;inset:0;z-index:19000;display:grid;place-items:center;padding:18px;background:rgba(43,31,7,.62);backdrop-filter:blur(5px)}.account-overlay.hidden{display:none!important}.account-panel{width:min(100%,440px);max-height:90vh;overflow:auto;background:#fffdf5;color:var(--text);border:2px solid var(--brand);border-radius:22px;padding:22px;box-shadow:0 24px 90px #0005}.account-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.account-heading h2{font-size:24px;margin:2px 0}.account-label{display:block;font-size:13px;font-weight:800;margin:12px 0 6px}.account-panel form .btn{margin-top:14px}.account-status{font-size:12px;line-height:1.5;color:var(--muted);background:#fff5d7;border:1px solid var(--line);border-radius:10px;padding:10px;margin:14px 0 0}@media(max-width:480px){.header-actions{justify-content:flex-start}.header-actions .btn{flex:1}.account-panel{padding:17px}}
+
+    .webport-loader{position:fixed;inset:0;z-index:50000;display:grid;place-items:center;background:#f6c943;color:#3b2b08;padding:20px;transition:opacity .35s ease,visibility .35s ease}.webport-loader.done{opacity:0;visibility:hidden;pointer-events:none}.webport-loader-card{width:min(420px,100%);padding:26px;background:#fff;border:1px solid #ead69a;border-radius:18px;box-shadow:0 10px 30px rgba(112,75,0,.16);text-align:center}.webport-loader-bee{font-size:42px}.webport-loader-title{font-size:23px;font-weight:850;margin:5px 0}.webport-loader-copy{font-size:13px;color:#79632e}.webport-loader-track{height:10px;background:#fff2bf;border-radius:99px;overflow:hidden;margin:18px 0 8px}.webport-loader-fill{height:100%;width:0;background:#d99b00;border-radius:99px;transition:width .18s ease}.webport-loader-percent{font-size:12px;font-weight:800;color:#9a6900}.webport-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.webport-actions .btn{font-size:13px;padding:8px 11px}@media(max-width:480px){.webport-actions{width:100%}.webport-actions .btn{flex:1}}
+
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20y%3D%22.9em%22%20font-size%3D%2290%22%3E%F0%9F%90%9D%3C%2Ftext%3E%3C%2Fsvg%3E">
 </head>
 <body>
+<div class="webport-loader" id="webport-loader" role="status" aria-live="polite"><div class="webport-loader-card"><div class="webport-loader-bee">🐝</div><div class="webport-loader-title">Spelling Bee Challenge</div><div class="webport-loader-copy" id="webport-loader-copy">Loading your hive…</div><div class="webport-loader-track"><div class="webport-loader-fill" id="webport-loader-fill"></div></div><div class="webport-loader-percent" id="webport-loader-percent">0%</div></div></div>
 <div class="bee-flight-layer" aria-hidden="true">
   <span class="flying-bee" style="--bee-top:9%;--bee-size:23px;--bee-duration:25s;--bee-delay:-17s">🐝</span>
   <span class="flying-bee" style="--bee-top:23%;--bee-size:19px;--bee-duration:31s;--bee-delay:-7s">🐝</span>
@@ -85,7 +89,7 @@
     <p class="hero-copy">Practice all 450 words with their dictionary definitions and example sentences. Listen to the announcer, spell the word, and track your progress.</p>
     <div class="source-pill">✓ 450 words · 450 definitions · 450 example sentences</div>
     <div id="status" class="source-pill" role="status" aria-live="polite">Starting game…</div>
-    <div class="header-actions"><button class="btn menu-trigger" type="button" id="open-hive-menu">☰ Hive Menu</button></div>
+    <div class="header-actions"><div class="webport-actions"><button class="btn" type="button" id="webport-save" title="Save your current progress">💾 Save</button><button class="btn" type="button" id="webport-fullscreen" title="Toggle fullscreen">⛶ Fullscreen</button><button class="btn" type="button" id="webport-reset" title="Reset all saved game progress">↻ Reset</button><button class="btn menu-trigger" type="button" id="open-hive-menu">☰ Hive Menu</button></div></div>
   </header>
   <div class="hive-menu-overlay hidden" id="hive-menu-overlay" aria-hidden="true"><section class="hive-menu-panel" role="dialog" aria-modal="true" aria-labelledby="hive-menu-title"><div class="hive-menu-heading"><div><div class="eyebrow" style="color:var(--muted)">Your personal hive</div><h2 id="hive-menu-title">🐝 Hive Menu</h2></div><button class="btn" type="button" id="close-hive-menu" aria-label="Close menu">✕ Close</button></div><div class="hive-menu-content">
       <section class="card customize-card" id="customization-menu"><h2>🎨 Customize Your Hive</h2><p class="section-note">Your equipped Decor Kit controls your hive's colors and style. Purchase kits in the Decor Kit Shop.</p><label>Owned background<select class="search-input" id="background-choice"><option value="honeycomb">Honeycomb (free)</option></select></label><p class="section-note" style="margin-top:9px">The classic golden honeycomb stays available at all times.</p></section>
@@ -5342,6 +5346,18 @@
   });
   $('mode-controls').dataset.currentMode='practice';syncModeControls();words=levelWords(tier);saveModeState('practice');updateStats();render();
   $('status').textContent='Ready — all 450 words and example sentences are built in.';
+
+  const webportLoader=$('webport-loader'),webportFill=$('webport-loader-fill'),webportPercent=$('webport-loader-percent'),webportCopy=$('webport-loader-copy');
+  let webportProgress=0;
+  const webportTicker=setInterval(()=>{webportProgress=Math.min(92,webportProgress+Math.max(1,Math.round((92-webportProgress)*.12)));webportFill.style.width=webportProgress+'%';webportPercent.textContent=webportProgress+'%';},90);
+  $('webport-save').addEventListener('click',()=>{saveHive();try{localStorage.setItem(STORE_KEY,JSON.stringify(hiveState));toast('💾 Progress saved on this device!');}catch(e){toast('Unable to save progress in this browser.');}});
+  $('webport-fullscreen').addEventListener('click',async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen();$('webport-fullscreen').textContent='⛶ Exit fullscreen';}else{await document.exitFullscreen();$('webport-fullscreen').textContent='⛶ Fullscreen';}}catch(e){toast('Fullscreen is not available in this browser.');}});
+  document.addEventListener('fullscreenchange',()=>{$('webport-fullscreen').textContent=document.fullscreenElement?'⛶ Exit fullscreen':'⛶ Fullscreen';});
+  $('webport-reset').addEventListener('click',()=>{if(!confirm('Reset all saved Spelling Bee progress, Honeygems, achievements, and cosmetics on this device? This cannot be undone.'))return;try{localStorage.removeItem(STORE_KEY);}catch(e){}location.reload();});
+  webportCopy.textContent='Your words and saved hive data are ready.';
+  clearInterval(webportTicker);webportFill.style.width='100%';webportPercent.textContent='100%';
+  setTimeout(()=>webportLoader.classList.add('done'),350);
+
 })();
 </script>
 
