@@ -1,3 +1,4958 @@
-{"text":"[\n  {\n    \"number\": 1,\n    \"level\": \"One Bee\",\n    \"word\": \"ran\",\n    \"accepted_spellings\": [\n      \"ran\"\n    ],\n    \"part_of_speech\": \"verb\",\n    \"definition\": \"went by moving the legs quickly : went faster than a walk.\",\n    \"example_sentence\": \"She ran across the playground to catch up with her friends.\"\n  },\n  {\n    \"number\": 2,\n    \"level\": \"One Bee\",\n    \"word\": \"wind\",\n    \"accepted_spellings\": [\n      \"wind\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"air that is moving.\",\n    \"example_sentence\": \"A cool wind blew the dry leaves across the yard.\"\n  },\n  {\n    \"number\": 3,\n    \"level\": \"One Bee\",\n    \"word\": \"leg\",\n    \"accepted_spellings\": [\n      \"leg\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"one of the appendages of an animal that are used chiefly in supporting the body and in moving from point to point especially by walking.\",\n    \"example_sentence\": \"The soccer player stretched his left leg before the match.\"\n  },\n  {\n    \"number\": 4,\n    \"level\": \"One Bee\",\n    \"word\": \"dirt\",\n    \"accepted_spellings\": [\n      \"dirt\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"earth, soil, or sand.\",\n    \"example_sentence\": \"He dug a small hole in the dirt to plant the flower.\"\n  },\n  {\n    \"number\": 5,\n    \"level\": \"One Bee\",\n    \"word\": \"rod\",\n    \"accepted_spellings\": [\n      \"rod\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"a slender bar resembling a wand of wood.\",\n    \"example_sentence\": \"She held her fishing rod steady over the edge of the dock.\"\n  },\n  {\n    \"number\": 6,\n    \"level\": \"One Bee\",\n    \"word\": \"good\",\n    \"accepted_spellings\": [\n      \"good\"\n    ],\n    \"part_of_speech\": \"adjective\",\n    \"definition\": \"correct, proper, or right.\",\n    \"example_sentence\": \"You did a good job solving that tricky math puzzle.\"\n  },\n  {\n    \"number\": 7,\n    \"level\": \"One Bee\",\n    \"word\": \"most\",\n    \"accepted_spellings\": [\n      \"most\"\n    ],\n    \"part_of_speech\": \"adjective\",\n    \"definition\": \"the greatest number of.\",\n    \"example_sentence\": \"Most students finished their reading assignment before the bell rang.\"\n  },\n  {\n    \"number\": 8,\n    \"level\": \"One Bee\",\n    \"word\": \"hurt\",\n    \"accepted_spellings\": [\n      \"hurt\"\n    ],\n    \"part_of_speech\": \"adjective\",\n    \"definition\": \"injured in body or spirit.\",\n    \"example_sentence\": \"The veterinarian gently examined the hurt puppy's paw.\"\n  },\n  {\n    \"number\": 9,\n    \"level\": \"One Bee\",\n    \"word\": \"shy\",\n    \"accepted_spellings\": [\n      \"shy\"\n    ],\n    \"part_of_speech\": \"adjective\",\n    \"definition\": \"easily frightened or scared.\",\n    \"example_sentence\": \"The shy kitten hid under the sofa when guests arrived.\"\n  },\n  {\n    \"number\": 10,\n    \"level\": \"One Bee\",\n    \"word\": \"bunny\",\n    \"accepted_spellings\": [\n      \"bunny\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"a young rabbit.\",\n    \"example_sentence\": \"A gray bunny nibbled on clover in the garden.\"\n  },\n  {\n    \"number\": 11,\n    \"level\": \"One Bee\",\n    \"word\": \"down\",\n    \"accepted_spellings\": [\n      \"down\"\n    ],\n    \"part_of_speech\": \"adverb\",\n    \"definition\": \"from a higher place to a lower place.\",\n    \"example_sentence\": \"Please carry the heavy box down to the first floor.\"\n  },\n  {\n    \"number\": 12,\n    \"level\": \"One Bee\",\n    \"word\": \"steps\",\n    \"accepted_spellings\": [\n      \"steps\"\n    ],\n    \"part_of_speech\": \"plural noun\",\n    \"definition\": \"things to put the foot on in moving upward or downward.\",\n    \"example_sentence\": \"Climb the front steps carefully because they are wet.\"\n  },\n  {\n    \"number\": 13,\n    \"level\": \"One Bee\",\n    \"word\": \"drink\",\n    \"accepted_spellings\": [\n      \"drink\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"any natural or prepared liquid for swallowing : a beverage.\",\n    \"example_sentence\": \"He poured a cold drink of water after mowing the lawn.\"\n  },\n  {\n    \"number\": 14,\n    \"level\": \"One Bee\",\n    \"word\": \"silly\",\n    \"accepted_spellings\": [\n      \"silly\"\n    ],\n    \"part_of_speech\": \"adjective\",\n    \"definition\": \"lacking importance or serious meaning.\",\n    \"example_sentence\": \"We laughed at the clown's silly oversized shoes.\"\n  },\n  {\n    \"number\": 15,\n    \"level\": \"One Bee\",\n    \"word\": \"sick\",\n    \"accepted_spellings\": [\n      \"sick\"\n    ],\n    \"part_of_speech\": \"adjective\",\n    \"definition\": \"not well or in good health.\",\n    \"example_sentence\": \"Maya stayed home from school today because she felt sick.\"\n  },\n  {\n    \"number\": 16,\n    \"level\": \"One Bee\",\n    \"word\": \"path\",\n    \"accepted_spellings\": [\n      \"path\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"a track or way made for a specific use.\",\n    \"example_sentence\": \"Follow the gravel path through the center of the park.\"\n  },\n  {\n    \"number\": 17,\n    \"level\": \"One Bee\",\n    \"word\": \"mist\",\n    \"accepted_spellings\": [\n      \"mist\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"a fine spray : fog.\",\n    \"example_sentence\": \"Early morning mist floated just above the quiet pond.\"\n  },\n  {\n    \"number\": 18,\n    \"level\": \"One Bee\",\n    \"word\": \"stars\",\n    \"accepted_spellings\": [\n      \"stars\"\n    ],\n    \"part_of_speech\": \"plural noun\",\n    \"definition\": \"objects in the sky resembling luminous points and usually only bright enough to be seen at night.\",\n    \"example_sentence\": \"Hundreds of stars sparkled brightly in the clear night sky.\"\n  },\n  {\n    \"number\": 19,\n    \"level\": \"One Bee\",\n    \"word\": \"truck\",\n    \"accepted_spellings\": [\n      \"truck\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"a vehicle built for moving things in its own frame.\",\n    \"example_sentence\": \"The delivery truck backed up to the store's loading dock.\"\n  },\n  {\n    \"number\": 20,\n    \"level\": \"One Bee\",\n    \"word\": \"fire\",\n    \"accepted_spellings\": [\n      \"fire\"\n    ],\n    \"part_of_speech\": \"noun\",\n    \"definition\": \"combustion as manifested in light, flame, and heat.\",\n    \"example_sentence\": \"They roasted marshmallows over the warm fire at camp.\"\n  },\n  {\n    \"number\": 21,\n    \"level\": \"One Bee\",","hasMore":true}
-
-Before your final reply: if this result confirms the requested website edit has finished and is published (including a read-only check after the edit), and you have not yet refreshed the preview for this latest edit, call WixSitePanel once with the same selected site ID, name and its actual live or preview URL to show the updated site. Do this even if the URL is unchanged or a preview is already open. Do not ask the user to refresh. Do not open a preview for failed, pending or draft-only edits, unrelated account changes, an unverified URL, or a standalone read with no requested edit. Never claim the preview was refreshed unless this tool call succeeds.
+[
+  {
+    "number": 1,
+    "level": "One Bee",
+    "word": "ran",
+    "accepted_spellings": [
+      "ran"
+    ],
+    "part_of_speech": "verb",
+    "definition": "went by moving the legs quickly : went faster than a walk.",
+    "example_sentence": "She ran across the playground to catch up with her friends."
+  },
+  {
+    "number": 2,
+    "level": "One Bee",
+    "word": "wind",
+    "accepted_spellings": [
+      "wind"
+    ],
+    "part_of_speech": "noun",
+    "definition": "air that is moving.",
+    "example_sentence": "A cool wind blew the dry leaves across the yard."
+  },
+  {
+    "number": 3,
+    "level": "One Bee",
+    "word": "leg",
+    "accepted_spellings": [
+      "leg"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one of the appendages of an animal that are used chiefly in supporting the body and in moving from point to point especially by walking.",
+    "example_sentence": "The soccer player stretched his left leg before the match."
+  },
+  {
+    "number": 4,
+    "level": "One Bee",
+    "word": "dirt",
+    "accepted_spellings": [
+      "dirt"
+    ],
+    "part_of_speech": "noun",
+    "definition": "earth, soil, or sand.",
+    "example_sentence": "He dug a small hole in the dirt to plant the flower."
+  },
+  {
+    "number": 5,
+    "level": "One Bee",
+    "word": "rod",
+    "accepted_spellings": [
+      "rod"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a slender bar resembling a wand of wood.",
+    "example_sentence": "She held her fishing rod steady over the edge of the dock."
+  },
+  {
+    "number": 6,
+    "level": "One Bee",
+    "word": "good",
+    "accepted_spellings": [
+      "good"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "correct, proper, or right.",
+    "example_sentence": "You did a good job solving that tricky math puzzle."
+  },
+  {
+    "number": 7,
+    "level": "One Bee",
+    "word": "most",
+    "accepted_spellings": [
+      "most"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "the greatest number of.",
+    "example_sentence": "Most students finished their reading assignment before the bell rang."
+  },
+  {
+    "number": 8,
+    "level": "One Bee",
+    "word": "hurt",
+    "accepted_spellings": [
+      "hurt"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "injured in body or spirit.",
+    "example_sentence": "The veterinarian gently examined the hurt puppy's paw."
+  },
+  {
+    "number": 9,
+    "level": "One Bee",
+    "word": "shy",
+    "accepted_spellings": [
+      "shy"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "easily frightened or scared.",
+    "example_sentence": "The shy kitten hid under the sofa when guests arrived."
+  },
+  {
+    "number": 10,
+    "level": "One Bee",
+    "word": "bunny",
+    "accepted_spellings": [
+      "bunny"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a young rabbit.",
+    "example_sentence": "A gray bunny nibbled on clover in the garden."
+  },
+  {
+    "number": 11,
+    "level": "One Bee",
+    "word": "down",
+    "accepted_spellings": [
+      "down"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "from a higher place to a lower place.",
+    "example_sentence": "Please carry the heavy box down to the first floor."
+  },
+  {
+    "number": 12,
+    "level": "One Bee",
+    "word": "steps",
+    "accepted_spellings": [
+      "steps"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "things to put the foot on in moving upward or downward.",
+    "example_sentence": "Climb the front steps carefully because they are wet."
+  },
+  {
+    "number": 13,
+    "level": "One Bee",
+    "word": "drink",
+    "accepted_spellings": [
+      "drink"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any natural or prepared liquid for swallowing : a beverage.",
+    "example_sentence": "He poured a cold drink of water after mowing the lawn."
+  },
+  {
+    "number": 14,
+    "level": "One Bee",
+    "word": "silly",
+    "accepted_spellings": [
+      "silly"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "lacking importance or serious meaning.",
+    "example_sentence": "We laughed at the clown's silly oversized shoes."
+  },
+  {
+    "number": 15,
+    "level": "One Bee",
+    "word": "sick",
+    "accepted_spellings": [
+      "sick"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not well or in good health.",
+    "example_sentence": "Maya stayed home from school today because she felt sick."
+  },
+  {
+    "number": 16,
+    "level": "One Bee",
+    "word": "path",
+    "accepted_spellings": [
+      "path"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a track or way made for a specific use.",
+    "example_sentence": "Follow the gravel path through the center of the park."
+  },
+  {
+    "number": 17,
+    "level": "One Bee",
+    "word": "mist",
+    "accepted_spellings": [
+      "mist"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a fine spray : fog.",
+    "example_sentence": "Early morning mist floated just above the quiet pond."
+  },
+  {
+    "number": 18,
+    "level": "One Bee",
+    "word": "stars",
+    "accepted_spellings": [
+      "stars"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "objects in the sky resembling luminous points and usually only bright enough to be seen at night.",
+    "example_sentence": "Hundreds of stars sparkled brightly in the clear night sky."
+  },
+  {
+    "number": 19,
+    "level": "One Bee",
+    "word": "truck",
+    "accepted_spellings": [
+      "truck"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a vehicle built for moving things in its own frame.",
+    "example_sentence": "The delivery truck backed up to the store's loading dock."
+  },
+  {
+    "number": 20,
+    "level": "One Bee",
+    "word": "fire",
+    "accepted_spellings": [
+      "fire"
+    ],
+    "part_of_speech": "noun",
+    "definition": "combustion as manifested in light, flame, and heat.",
+    "example_sentence": "They roasted marshmallows over the warm fire at camp."
+  },
+  {
+    "number": 21,
+    "level": "One Bee",
+    "word": "still",
+    "accepted_spellings": [
+      "still"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not moving: stationary.",
+    "example_sentence": "The water in the lake was completely still at dawn."
+  },
+  {
+    "number": 22,
+    "level": "One Bee",
+    "word": "hello",
+    "accepted_spellings": [
+      "hello"
+    ],
+    "part_of_speech": "interjection",
+    "definition": "— used as a familiar greeting or in answering the telephone or to express surprise.",
+    "example_sentence": "She smiled and said hello when she answered the phone."
+  },
+  {
+    "number": 23,
+    "level": "One Bee",
+    "word": "bush",
+    "accepted_spellings": [
+      "bush"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a low densely branched woody plant.",
+    "example_sentence": "Bright red berries grew on the leafy bush by the fence."
+  },
+  {
+    "number": 24,
+    "level": "One Bee",
+    "word": "late",
+    "accepted_spellings": [
+      "late"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "coming or doing after the due, usual, or proper time : not early.",
+    "example_sentence": "Our bus arrived ten minutes late because of heavy traffic."
+  },
+  {
+    "number": 25,
+    "level": "One Bee",
+    "word": "pump",
+    "accepted_spellings": [
+      "pump"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a device that raises or transfers fluids or gases especially by suction or pressure or both.",
+    "example_sentence": "He used a hand pump to inflate his flat bicycle tire."
+  },
+  {
+    "number": 26,
+    "level": "One Bee",
+    "word": "shell",
+    "accepted_spellings": [
+      "shell"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a hard protective covering of an animal.",
+    "example_sentence": "A turtle pulls its head inside its hard shell for protection."
+  },
+  {
+    "number": 27,
+    "level": "One Bee",
+    "word": "yarn",
+    "accepted_spellings": [
+      "yarn"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a long, thin thread used for knitting or weaving.",
+    "example_sentence": "Grandma bought blue yarn to knit a warm winter scarf."
+  },
+  {
+    "number": 28,
+    "level": "One Bee",
+    "word": "wings",
+    "accepted_spellings": [
+      "wings"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "the parts of an animal’s body that it moves to fly.",
+    "example_sentence": "The hawk spread its wide wings and glided over the field."
+  },
+  {
+    "number": 29,
+    "level": "One Bee",
+    "word": "sharp",
+    "accepted_spellings": [
+      "sharp"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "tapering to a fine point.",
+    "example_sentence": "Be careful with that sharp pencil point."
+  },
+  {
+    "number": 30,
+    "level": "One Bee",
+    "word": "easy",
+    "accepted_spellings": [
+      "easy"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "involving little difficulty or hardship to do.",
+    "example_sentence": "The first few questions on the quiz were very easy."
+  },
+  {
+    "number": 31,
+    "level": "One Bee",
+    "word": "body",
+    "accepted_spellings": [
+      "body"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the physical part of human beings.",
+    "example_sentence": "Regular exercise and sleep keep your body healthy."
+  },
+  {
+    "number": 32,
+    "level": "One Bee",
+    "word": "house",
+    "accepted_spellings": [
+      "house"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a building containing living quarters for one or a few families.",
+    "example_sentence": "Their family moved into a brick house on Oak Street."
+  },
+  {
+    "number": 33,
+    "level": "One Bee",
+    "word": "rich",
+    "accepted_spellings": [
+      "rich"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "having large amounts of wealth.",
+    "example_sentence": "The rich merchant donated money to build a new library."
+  },
+  {
+    "number": 34,
+    "level": "One Bee",
+    "word": "shift",
+    "accepted_spellings": [
+      "shift"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a scheduled period of work or duty.",
+    "example_sentence": "My older brother works the evening shift at the bakery."
+  },
+  {
+    "number": 35,
+    "level": "One Bee",
+    "word": "heart",
+    "accepted_spellings": [
+      "heart"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a hollow muscular organ of vertebrate animals that by its rhythmic contraction acts as a force pump maintaining the circulation of the blood.",
+    "example_sentence": "Her heart beat faster after sprinting up the steep hill."
+  },
+  {
+    "number": 36,
+    "level": "One Bee",
+    "word": "tusk",
+    "accepted_spellings": [
+      "tusk"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a large, long tooth that sticks out of an animal’s mouth.",
+    "example_sentence": "The elephant used its long ivory tusk to strip bark from a tree."
+  },
+  {
+    "number": 37,
+    "level": "One Bee",
+    "word": "shoot",
+    "accepted_spellings": [
+      "shoot"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to send forth a ball or puck in a game especially toward a particular goal.",
+    "example_sentence": "He practiced how to shoot the hockey puck into the net."
+  },
+  {
+    "number": 38,
+    "level": "One Bee",
+    "word": "seal",
+    "accepted_spellings": [
+      "seal"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a marine aquatic carnivorous mammal that lives near cold seacoasts or on ice floats, has webbed flippers adapted for swimming, and has been hunted for its fur, hide, and oil.",
+    "example_sentence": "A harbor seal rested on the sunny rocks near the shore."
+  },
+  {
+    "number": 39,
+    "level": "One Bee",
+    "word": "even",
+    "accepted_spellings": [
+      "even"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "being any number that can be exactly divided by two.",
+    "example_sentence": "Twelve is an even number because it divides cleanly by two."
+  },
+  {
+    "number": 40,
+    "level": "One Bee",
+    "word": "dive",
+    "accepted_spellings": [
+      "dive"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to plunge into water headfirst.",
+    "example_sentence": "She learned how to dive headfirst into the deep end of the pool."
+  },
+  {
+    "number": 41,
+    "level": "One Bee",
+    "word": "claws",
+    "accepted_spellings": [
+      "claws"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "sharp nails on the toes of animals, especially when such nails are slender and curved (as with those of a bird or cat).",
+    "example_sentence": "The eagle gripped the branch with its curved claws."
+  },
+  {
+    "number": 42,
+    "level": "One Bee",
+    "word": "crack",
+    "accepted_spellings": [
+      "crack"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to break (something brittle or hollow) with a sharp or explosive sound.",
+    "example_sentence": "You need to crack three eggs into the mixing bowl."
+  },
+  {
+    "number": 43,
+    "level": "One Bee",
+    "word": "come",
+    "accepted_spellings": [
+      "come"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to move toward something : to approach.",
+    "example_sentence": "Please come closer so everyone can hear your story."
+  },
+  {
+    "number": 44,
+    "level": "One Bee",
+    "word": "fine",
+    "accepted_spellings": [
+      "fine"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "all right : satisfactory, adequate.",
+    "example_sentence": "Your handwriting looks fine for the final poster."
+  },
+  {
+    "number": 45,
+    "level": "One Bee",
+    "word": "winter",
+    "accepted_spellings": [
+      "winter"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the season between autumn and spring.",
+    "example_sentence": "Snowstorms are common in our town during winter."
+  },
+  {
+    "number": 46,
+    "level": "One Bee",
+    "word": "apple",
+    "accepted_spellings": [
+      "apple"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a round fruit that grows on trees and has crisp white flesh and red, yellow, or green skin.",
+    "example_sentence": "She packed a crisp red apple in her school lunchbox."
+  },
+  {
+    "number": 47,
+    "level": "One Bee",
+    "word": "sound",
+    "accepted_spellings": [
+      "sound"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a noise or tone.",
+    "example_sentence": "The sound of distant thunder echoed across the valley."
+  },
+  {
+    "number": 48,
+    "level": "One Bee",
+    "word": "mossy",
+    "accepted_spellings": [
+      "mossy"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "overgrown with or covered with a plant of a class of spore-producing plants or something like it.",
+    "example_sentence": "We stepped carefully over the slippery mossy stones."
+  },
+  {
+    "number": 49,
+    "level": "One Bee",
+    "word": "yellow",
+    "accepted_spellings": [
+      "yellow"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a color that is like that of ripe lemons or sunflowers.",
+    "example_sentence": "Bright yellow is the color of ripe lemons and sunflowers."
+  },
+  {
+    "number": 50,
+    "level": "One Bee",
+    "word": "shine",
+    "accepted_spellings": [
+      "shine"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to send out rays of light.",
+    "example_sentence": "Flashlights shine bright beams into the dark cave."
+  },
+  {
+    "number": 51,
+    "level": "One Bee",
+    "word": "chips",
+    "accepted_spellings": [
+      "chips"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "thin slices of potatoes that are deep-fried in fat.",
+    "example_sentence": "They served salsa alongside a basket of warm chips."
+  },
+  {
+    "number": 52,
+    "level": "One Bee",
+    "word": "beans",
+    "accepted_spellings": [
+      "beans"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "pods containing seeds that are eaten as vegetables.",
+    "example_sentence": "Green beans and mashed potatoes were served with dinner."
+  },
+  {
+    "number": 53,
+    "level": "One Bee",
+    "word": "mouth",
+    "accepted_spellings": [
+      "mouth"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the opening through which food passes into the body of an animal.",
+    "example_sentence": "Open your mouth wide so the dentist can check your teeth."
+  },
+  {
+    "number": 54,
+    "level": "One Bee",
+    "word": "spray",
+    "accepted_spellings": [
+      "spray"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to throw a liquid upon in the form of small drops.",
+    "example_sentence": "Use the garden hose to spray water onto the thirsty ferns."
+  },
+  {
+    "number": 55,
+    "level": "One Bee",
+    "word": "year",
+    "accepted_spellings": [
+      "year"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a cycle in a calendar having 365 days divided into 12 months beginning with January and ending with December.",
+    "example_sentence": "January marks the start of a brand-new calendar year."
+  },
+  {
+    "number": 56,
+    "level": "One Bee",
+    "word": "truth",
+    "accepted_spellings": [
+      "truth"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the real state of affairs : something that is the case : a fact.",
+    "example_sentence": "Always tell the truth even when you make a mistake."
+  },
+  {
+    "number": 57,
+    "level": "One Bee",
+    "word": "paper",
+    "accepted_spellings": [
+      "paper"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a thin sheet of fibers used in many ways, including as a surface for writing.",
+    "example_sentence": "Write your full name at the top of the lined paper."
+  },
+  {
+    "number": 58,
+    "level": "One Bee",
+    "word": "rabbit",
+    "accepted_spellings": [
+      "rabbit"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a long-eared, short-tailed, plant-eating mammal with long powerful hind legs and usually thick soft fur.",
+    "example_sentence": "A wild rabbit hopped quickly into the tall grass."
+  },
+  {
+    "number": 59,
+    "level": "One Bee",
+    "word": "feed",
+    "accepted_spellings": [
+      "feed"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to give food to.",
+    "example_sentence": "It is my turn to feed the goldfish before breakfast."
+  },
+  {
+    "number": 60,
+    "level": "One Bee",
+    "word": "tallest",
+    "accepted_spellings": [
+      "tallest"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of greater than average height among others of a kind or class.",
+    "example_sentence": "The redwood is the tallest tree in the entire forest."
+  },
+  {
+    "number": 61,
+    "level": "One Bee",
+    "word": "inside",
+    "accepted_spellings": [
+      "inside"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an interior or internal portion : the part within.",
+    "example_sentence": "The inside of the wooden jewelry box was lined with red velvet."
+  },
+  {
+    "number": 62,
+    "level": "One Bee",
+    "word": "frozen",
+    "accepted_spellings": [
+      "frozen"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "subject to severe cold : chilly.",
+    "example_sentence": "We bundled up in heavy coats during the frozen weather."
+  },
+  {
+    "number": 63,
+    "level": "One Bee",
+    "word": "speak",
+    "accepted_spellings": [
+      "speak"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to utter words : to talk.",
+    "example_sentence": "Please speak clearly when you give your presentation."
+  },
+  {
+    "number": 64,
+    "level": "One Bee",
+    "word": "cliffs",
+    "accepted_spellings": [
+      "cliffs"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "very steep, perpendicular or overhanging faces of rock, earth, or glacial ice of considerable height : precipices.",
+    "example_sentence": "Seabirds nested high along the steep coastal cliffs."
+  },
+  {
+    "number": 65,
+    "level": "One Bee",
+    "word": "whale",
+    "accepted_spellings": [
+      "whale"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an aquatic mammal that resembles a large fish.",
+    "example_sentence": "A blue whale is the largest mammal living in the ocean."
+  },
+  {
+    "number": 66,
+    "level": "One Bee",
+    "word": "market",
+    "accepted_spellings": [
+      "market"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a formal organized coming together of buyers and sellers of goods.",
+    "example_sentence": "We bought fresh peaches at the Saturday farmers market."
+  },
+  {
+    "number": 67,
+    "level": "One Bee",
+    "word": "flock",
+    "accepted_spellings": [
+      "flock"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a company of domestic mammals (as sheep or goats) herded together.",
+    "example_sentence": "The shepherd guided his flock of sheep across the pasture."
+  },
+  {
+    "number": 68,
+    "level": "One Bee",
+    "word": "crunch",
+    "accepted_spellings": [
+      "crunch"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to chew with a crushing or grinding noise.",
+    "example_sentence": "Dry autumn leaves crunch loudly beneath our hiking boots."
+  },
+  {
+    "number": 69,
+    "level": "One Bee",
+    "word": "lizard",
+    "accepted_spellings": [
+      "lizard"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any relatively long-bodied reptile with legs and tapering tail.",
+    "example_sentence": "A tiny green lizard sunbathed on the warm patio wall."
+  },
+  {
+    "number": 70,
+    "level": "One Bee",
+    "word": "beware",
+    "accepted_spellings": [
+      "beware"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to be on one’s guard : to be cautious : to take care.",
+    "example_sentence": "The sign on the gate warned visitors to beware of the dog."
+  },
+  {
+    "number": 71,
+    "level": "One Bee",
+    "word": "sparkle",
+    "accepted_spellings": [
+      "sparkle"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a tiny glittering particle or surface or a sudden burst of reflected light.",
+    "example_sentence": "Sunlight created a bright sparkle on the surface of the water."
+  },
+  {
+    "number": 72,
+    "level": "One Bee",
+    "word": "sweater",
+    "accepted_spellings": [
+      "sweater"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a knitted or sometimes crocheted jacket or pullover made in various styles and usually having ribbing around the neck, cuffs, and lower edge.",
+    "example_sentence": "Pull on a knitted sweater before going out in the chill."
+  },
+  {
+    "number": 73,
+    "level": "One Bee",
+    "word": "nurse",
+    "accepted_spellings": [
+      "nurse"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a person skilled in caring for and waiting on the infirm, the injured, or the sick.",
+    "example_sentence": "The school nurse checked his temperature and called his parents."
+  },
+  {
+    "number": 74,
+    "level": "One Bee",
+    "word": "wrong",
+    "accepted_spellings": [
+      "wrong"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not true, correct, or right.",
+    "example_sentence": "Check your addition so you do not write down the wrong answer."
+  },
+  {
+    "number": 75,
+    "level": "One Bee",
+    "word": "hopped",
+    "accepted_spellings": [
+      "hopped"
+    ],
+    "part_of_speech": "verb",
+    "definition": "moved by a quick springy leap or in a series of leaps : jumped.",
+    "example_sentence": "The green frog hopped from the lily pad into the pond."
+  },
+  {
+    "number": 76,
+    "level": "One Bee",
+    "word": "money",
+    "accepted_spellings": [
+      "money"
+    ],
+    "part_of_speech": "noun",
+    "definition": "something that is used to pay for goods or services.",
+    "example_sentence": "She saved her allowance money to buy a new skateboard."
+  },
+  {
+    "number": 77,
+    "level": "One Bee",
+    "word": "cabin",
+    "accepted_spellings": [
+      "cabin"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a small single-story low-roofed house of simple construction.",
+    "example_sentence": "Our family rented a cozy wooden cabin near the lake."
+  },
+  {
+    "number": 78,
+    "level": "One Bee",
+    "word": "darkness",
+    "accepted_spellings": [
+      "darkness"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the absence in part or in whole of light.",
+    "example_sentence": "When the power went out, the room was plunged into darkness."
+  },
+  {
+    "number": 79,
+    "level": "One Bee",
+    "word": "always",
+    "accepted_spellings": [
+      "always"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "on every occasion : at all times.",
+    "example_sentence": "He always brushes his teeth before going to bed."
+  },
+  {
+    "number": 80,
+    "level": "One Bee",
+    "word": "sprout",
+    "accepted_spellings": [
+      "sprout"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to grow, spring up, or come forth.",
+    "example_sentence": "Tiny green shoots will sprout from the seeds within a week."
+  },
+  {
+    "number": 81,
+    "level": "One Bee",
+    "word": "carve",
+    "accepted_spellings": [
+      "carve"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to cut (something) with deliberate care or practiced precision.",
+    "example_sentence": "Artists carve intricate statues out of blocks of wood or stone."
+  },
+  {
+    "number": 82,
+    "level": "One Bee",
+    "word": "shadows",
+    "accepted_spellings": [
+      "shadows"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "the dark figures cast upon a surface by a body intercepting the rays from a source of light.",
+    "example_sentence": "Tall trees cast long shadows across the lawn at sunset."
+  },
+  {
+    "number": 83,
+    "level": "One Bee",
+    "word": "morning",
+    "accepted_spellings": [
+      "morning"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the early part of the day until noon.",
+    "example_sentence": "We eat oatmeal and fruit every morning before school."
+  },
+  {
+    "number": 84,
+    "level": "One Bee",
+    "word": "alive",
+    "accepted_spellings": [
+      "alive"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "having life : not dead or inanimate.",
+    "example_sentence": "Watering the wilted plant helped keep it alive."
+  },
+  {
+    "number": 85,
+    "level": "One Bee",
+    "word": "earth",
+    "accepted_spellings": [
+      "earth"
+    ],
+    "part_of_speech": "noun",
+    "definition": "soil, ground.",
+    "example_sentence": "He pressed the moist earth firmly around the sapling's roots."
+  },
+  {
+    "number": 86,
+    "level": "One Bee",
+    "word": "friend",
+    "accepted_spellings": [
+      "friend"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one that seeks the society or welfare of another whom he or she holds in affection, respect, or esteem or whose companionship and personality are pleasurable.",
+    "example_sentence": "A loyal friend stands by you during tough times."
+  },
+  {
+    "number": 87,
+    "level": "One Bee",
+    "word": "lovely",
+    "accepted_spellings": [
+      "lovely"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "delightful for beauty, harmony, or grace : attractive because of natural charm.",
+    "example_sentence": "The roses in the front garden looked lovely in full bloom."
+  },
+  {
+    "number": 88,
+    "level": "One Bee",
+    "word": "return",
+    "accepted_spellings": [
+      "return"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to go back or come back again (as to a place, person, or condition).",
+    "example_sentence": "Library books must return to the shelf by Friday afternoon."
+  },
+  {
+    "number": 89,
+    "level": "One Bee",
+    "word": "half",
+    "accepted_spellings": [
+      "half"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one of two equal parts into which a thing is divisible.",
+    "example_sentence": "She cut the sandwich in half to share with her sister."
+  },
+  {
+    "number": 90,
+    "level": "One Bee",
+    "word": "swift",
+    "accepted_spellings": [
+      "swift"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "moving or able to move with great speed.",
+    "example_sentence": "The swift cheetah easily outran the other animals."
+  },
+  {
+    "number": 91,
+    "level": "One Bee",
+    "word": "grandfather",
+    "accepted_spellings": [
+      "grandfather"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a father’s or mother’s father.",
+    "example_sentence": "My grandfather taught me how to play chess last summer."
+  },
+  {
+    "number": 92,
+    "level": "One Bee",
+    "word": "footprints",
+    "accepted_spellings": [
+      "footprints"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "impressions of the foot on a surface.",
+    "example_sentence": "Wet footprints led from the swimming pool to the back door."
+  },
+  {
+    "number": 93,
+    "level": "One Bee",
+    "word": "fear",
+    "accepted_spellings": [
+      "fear"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to be afraid of.",
+    "example_sentence": "Many pets fear the loud booming noise of fireworks."
+  },
+  {
+    "number": 94,
+    "level": "One Bee",
+    "word": "thirsty",
+    "accepted_spellings": [
+      "thirsty"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "experiencing a desire for drink.",
+    "example_sentence": "After running two laps, the players were very thirsty."
+  },
+  {
+    "number": 95,
+    "level": "One Bee",
+    "word": "peer",
+    "accepted_spellings": [
+      "peer"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one that is of the same or equal standing (as in law, rank, quality, age, ability) with another : an equal.",
+    "example_sentence": "Each student asked a peer to proofread their essay."
+  },
+  {
+    "number": 96,
+    "level": "One Bee",
+    "word": "gentle",
+    "accepted_spellings": [
+      "gentle"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "benignly gracious or kind in manner : not harsh or stern : mild.",
+    "example_sentence": "Use a gentle touch when petting the newborn kitten."
+  },
+  {
+    "number": 97,
+    "level": "One Bee",
+    "word": "riddle",
+    "accepted_spellings": [
+      "riddle"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a puzzling question to be guessed at.",
+    "example_sentence": "Nobody could guess the answer to her clever riddle."
+  },
+  {
+    "number": 98,
+    "level": "One Bee",
+    "word": "voice",
+    "accepted_spellings": [
+      "voice"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the ability to speak.",
+    "example_sentence": "After resting his throat, the singer finally got his voice back."
+  },
+  {
+    "number": 99,
+    "level": "One Bee",
+    "word": "peach",
+    "accepted_spellings": [
+      "peach"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a sweet juicy edible fruit which is used as a fresh or cooked fruit, in preserves or dried.",
+    "example_sentence": "Juice dripped down his chin when he bit into the ripe peach."
+  },
+  {
+    "number": 100,
+    "level": "One Bee",
+    "word": "pancake",
+    "accepted_spellings": [
+      "pancake"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a flat bread made of thin batter consisting basically of flour, liquid, and leavening and cooked on both sides on a griddle.",
+    "example_sentence": "She flipped the golden pancake on the hot griddle."
+  },
+  {
+    "number": 101,
+    "level": "One Bee",
+    "word": "illness",
+    "accepted_spellings": [
+      "illness"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an unhealthy condition of the body or mind.",
+    "example_sentence": "A sudden illness kept the lead actor from performing tonight."
+  },
+  {
+    "number": 102,
+    "level": "One Bee",
+    "word": "lead",
+    "accepted_spellings": [
+      "lead"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a soft metallic element that is bluish white when freshly cut but tarnishes readily in moist air to dull gray and is used often in solder, acid-resistant linings, and also shields against radioactivity.",
+    "example_sentence": "Heavy aprons made with lead protect patients during X-rays."
+  },
+  {
+    "number": 103,
+    "level": "One Bee",
+    "word": "groan",
+    "accepted_spellings": [
+      "groan"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a deep, sudden, unintentional sound that usually indicates pain, grief, or sometimes disapproval or annoyance.",
+    "example_sentence": "He let out a loud groan when he realized he forgot his keys."
+  },
+  {
+    "number": 104,
+    "level": "One Bee",
+    "word": "sloth",
+    "accepted_spellings": [
+      "sloth"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a slow-moving brownish or grayish mammal with very long front legs and long curved claws that hangs from branches and eats leaves and fruit.",
+    "example_sentence": "A three-toed sloth hangs upside down from rainforest branches."
+  },
+  {
+    "number": 105,
+    "level": "One Bee",
+    "word": "knit",
+    "accepted_spellings": [
+      "knit"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to form a fabric by the interlacing of a yarn or yarns in a series of connected loops by means of hand or machine needles.",
+    "example_sentence": "She learned how to knit a scarf using two wooden needles."
+  },
+  {
+    "number": 106,
+    "level": "One Bee",
+    "word": "cloak",
+    "accepted_spellings": [
+      "cloak"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a loose piece of outer clothing (such as a cape or an overcoat).",
+    "example_sentence": "The traveler wrapped a warm wool cloak around his shoulders."
+  },
+  {
+    "number": 107,
+    "level": "One Bee",
+    "word": "parade",
+    "accepted_spellings": [
+      "parade"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a public procession : the movement of people or things in order.",
+    "example_sentence": "Marching bands played lively music during the holiday parade."
+  },
+  {
+    "number": 108,
+    "level": "One Bee",
+    "word": "whistle",
+    "accepted_spellings": [
+      "whistle"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a small wind instrument in which sound is produced by the forcible passage of breath through a slit in a short tube (as of wood or metal).",
+    "example_sentence": "The referee blew a silver whistle to stop the game."
+  },
+  {
+    "number": 109,
+    "level": "One Bee",
+    "word": "total",
+    "accepted_spellings": [
+      "total"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "constituting an entire number or amount.",
+    "example_sentence": "What is the total cost of all three items combined."
+  },
+  {
+    "number": 110,
+    "level": "One Bee",
+    "word": "indoors",
+    "accepted_spellings": [
+      "indoors"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a building.",
+    "example_sentence": "Rain forced the children to play indoors all afternoon."
+  },
+  {
+    "number": 111,
+    "level": "One Bee",
+    "word": "trouble",
+    "accepted_spellings": [
+      "trouble"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a cause of disturbance, annoyance, or distress.",
+    "example_sentence": "Stormy weather caused trouble for flights at the airport."
+  },
+  {
+    "number": 112,
+    "level": "One Bee",
+    "word": "relax",
+    "accepted_spellings": [
+      "relax"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to rest.",
+    "example_sentence": "Take a few minutes to relax on the couch after practice."
+  },
+  {
+    "number": 113,
+    "level": "One Bee",
+    "word": "finish",
+    "accepted_spellings": [
+      "finish"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to arrive at the end of : to complete.",
+    "example_sentence": "Make sure you finish your homework before dinner."
+  },
+  {
+    "number": 114,
+    "level": "One Bee",
+    "word": "holiday",
+    "accepted_spellings": [
+      "holiday"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a day on which one is free from usual everyday activity or work.",
+    "example_sentence": "Thanksgiving is a national holiday celebrated in November."
+  },
+  {
+    "number": 115,
+    "level": "One Bee",
+    "word": "safety",
+    "accepted_spellings": [
+      "safety"
+    ],
+    "part_of_speech": "noun",
+    "definition": "freedom from exposure to danger.",
+    "example_sentence": "Wearing a helmet is important for your safety while biking."
+  },
+  {
+    "number": 116,
+    "level": "One Bee",
+    "word": "stout",
+    "accepted_spellings": [
+      "stout"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "characterized by physical or moral bravery : courageous : valiant.",
+    "example_sentence": "The stout firefighter entered the smoky building without fear."
+  },
+  {
+    "number": 117,
+    "level": "One Bee",
+    "word": "spiders",
+    "accepted_spellings": [
+      "spiders"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "arachnids having a short, usually unsegmented abdomen, poison fangs, and two or more pairs of spinnerets at the posterior end of the abdomen for spinning threads of silk for various uses (as in making cocoons for their eggs or webs to catch prey).",
+    "example_sentence": "Garden spiders spin sticky webs to catch flying insects."
+  },
+  {
+    "number": 118,
+    "level": "One Bee",
+    "word": "entire",
+    "accepted_spellings": [
+      "entire"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "having nothing removed or left out : whole.",
+    "example_sentence": "He read the entire novel over a single weekend."
+  },
+  {
+    "number": 119,
+    "level": "One Bee",
+    "word": "library",
+    "accepted_spellings": [
+      "library"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a room or section of a building given over to books, manuscripts, or other literary and sometimes artistic materials usually kept in some convenient order for use but not for sale.",
+    "example_sentence": "We borrowed five mystery books from the public library."
+  },
+  {
+    "number": 120,
+    "level": "One Bee",
+    "word": "guide",
+    "accepted_spellings": [
+      "guide"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to direct or supervise especially toward some desirable end, course, way, or development.",
+    "example_sentence": "A tour leader will guide our group through the museum."
+  },
+  {
+    "number": 121,
+    "level": "One Bee",
+    "word": "hospital",
+    "accepted_spellings": [
+      "hospital"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an institution or place where sick or injured persons are given medical or surgical care.",
+    "example_sentence": "Doctors and nurses work together at the city hospital."
+  },
+  {
+    "number": 122,
+    "level": "One Bee",
+    "word": "mustard",
+    "accepted_spellings": [
+      "mustard"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a strong yellow condiment made of crushed seeds made into a paste.",
+    "example_sentence": "She spread yellow mustard onto her hot dog bun."
+  },
+  {
+    "number": 123,
+    "level": "One Bee",
+    "word": "company",
+    "accepted_spellings": [
+      "company"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an association of persons for carrying on a commercial or industrial enterprise or business.",
+    "example_sentence": "His mother works for a software company downtown."
+  },
+  {
+    "number": 124,
+    "level": "One Bee",
+    "word": "ginger",
+    "accepted_spellings": [
+      "ginger"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "an extremely pungent and aromatic rootlike plant stem that is usually dried and ground to a fine brownish powder and used as a spice.",
+    "example_sentence": "She stirred a teaspoon of ginger spice into the warm tea."
+  },
+  {
+    "number": 125,
+    "level": "One Bee",
+    "word": "narrow",
+    "accepted_spellings": [
+      "narrow"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not as wide as usual or as expected.",
+    "example_sentence": "The narrow alleyway was barely wide enough for one car."
+  },
+  {
+    "number": 126,
+    "level": "One Bee",
+    "word": "medium",
+    "accepted_spellings": [
+      "medium"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "intermediate in amount, quality, position, or degree : average.",
+    "example_sentence": "Choose a medium heat setting when cooking scrambled eggs."
+  },
+  {
+    "number": 127,
+    "level": "One Bee",
+    "word": "pennies",
+    "accepted_spellings": [
+      "pennies"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "cents of the U.S. or Canada.",
+    "example_sentence": "One hundred pennies equal one dollar."
+  },
+  {
+    "number": 128,
+    "level": "One Bee",
+    "word": "hiking",
+    "accepted_spellings": [
+      "hiking"
+    ],
+    "part_of_speech": "verb",
+    "definition": "marching, tramping, walking.",
+    "example_sentence": "Our family spent Saturday morning hiking up the mountain trail."
+  },
+  {
+    "number": 129,
+    "level": "One Bee",
+    "word": "foolish",
+    "accepted_spellings": [
+      "foolish"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "lacking in judgment, fit consideration, or intelligence.",
+    "example_sentence": "Leaving your bike unlocked overnight was a foolish choice."
+  },
+  {
+    "number": 130,
+    "level": "One Bee",
+    "word": "afraid",
+    "accepted_spellings": [
+      "afraid"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "filled with fear or alarm.",
+    "example_sentence": "Little Leo was afraid of the dark until he got a night-light."
+  },
+  {
+    "number": 131,
+    "level": "One Bee",
+    "word": "remember",
+    "accepted_spellings": [
+      "remember"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to bring to mind again : to think of again.",
+    "example_sentence": "Did you remember to lock the front door before leaving."
+  },
+  {
+    "number": 132,
+    "level": "One Bee",
+    "word": "result",
+    "accepted_spellings": [
+      "result"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to proceed, spring, or arise as a consequence.",
+    "example_sentence": "Flooding can result when heavy rain falls for several days."
+  },
+  {
+    "number": 133,
+    "level": "One Bee",
+    "word": "charming",
+    "accepted_spellings": [
+      "charming"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "fascinating and delighting : extremely pleasing : marked by compelling attraction or appeal.",
+    "example_sentence": "The charming cottage had flower boxes under every window."
+  },
+  {
+    "number": 134,
+    "level": "One Bee",
+    "word": "source",
+    "accepted_spellings": [
+      "source"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a firsthand document or primary reference work.",
+    "example_sentence": "Always cite a reliable source when writing a research paper."
+  },
+  {
+    "number": 135,
+    "level": "One Bee",
+    "word": "pearls",
+    "accepted_spellings": [
+      "pearls"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "dense concretions formed in various mollusks by deposition of thin layers of nacre about a foreign particle, that are typically round, and that exhibit various colors but are usually white or light-colored.",
+    "example_sentence": "Divers searched the oyster beds for natural white pearls."
+  },
+  {
+    "number": 136,
+    "level": "One Bee",
+    "word": "tangy",
+    "accepted_spellings": [
+      "tangy"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "having or suggestive of a sharp distinctive flavor that lingers on the tongue.",
+    "example_sentence": "Fresh lemonade has a sweet and tangy flavor."
+  },
+  {
+    "number": 137,
+    "level": "One Bee",
+    "word": "beasts",
+    "accepted_spellings": [
+      "beasts"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "wild mammals fierce by nature; especially : carnivorous wild mammals.",
+    "example_sentence": "Lions and tigers are fierce wild beasts."
+  },
+  {
+    "number": 138,
+    "level": "One Bee",
+    "word": "shivering",
+    "accepted_spellings": [
+      "shivering"
+    ],
+    "part_of_speech": "verb",
+    "definition": "trembling due to cold, fear, or physical pressure.",
+    "example_sentence": "The wet dog was shivering after swimming in the cold river."
+  },
+  {
+    "number": 139,
+    "level": "One Bee",
+    "word": "barge",
+    "accepted_spellings": [
+      "barge"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a roomy usually flat-bottomed boat used principally in harbors or inland waterways for the transport of goods.",
+    "example_sentence": "A flat-bottomed barge carried grain down the wide river."
+  },
+  {
+    "number": 140,
+    "level": "One Bee",
+    "word": "grumpily",
+    "accepted_spellings": [
+      "grumpily"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a manner that is moodily cross, surly or ill-humored.",
+    "example_sentence": "Tired from waking up early, he answered grumpily."
+  },
+  {
+    "number": 141,
+    "level": "One Bee",
+    "word": "smoothly",
+    "accepted_spellings": [
+      "smoothly"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "without roughness, abruptness, or interruption.",
+    "example_sentence": "The ice skater glided smoothly across the frozen rink."
+  },
+  {
+    "number": 142,
+    "level": "One Bee",
+    "word": "cottage",
+    "accepted_spellings": [
+      "cottage"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a small house typically used in the summer.",
+    "example_sentence": "They stayed at a small cottage near the beach all July."
+  },
+  {
+    "number": 143,
+    "level": "One Bee",
+    "word": "humble",
+    "accepted_spellings": [
+      "humble"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "modest or meek in spirit, manner, or appearance : not proud or haughty.",
+    "example_sentence": "Despite winning first prize, the artist remained humble."
+  },
+  {
+    "number": 144,
+    "level": "One Bee",
+    "word": "seventy",
+    "accepted_spellings": [
+      "seventy"
+    ],
+    "part_of_speech": "noun",
+    "definition": "seven tens : twice 35 : five times 14.",
+    "example_sentence": "Counting by tens, seventy comes right after sixty."
+  },
+  {
+    "number": 145,
+    "level": "One Bee",
+    "word": "dangle",
+    "accepted_spellings": [
+      "dangle"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to hang loosely especially with a swinging or jerking motion.",
+    "example_sentence": "Icicles began to dangle from the edge of the roof."
+  },
+  {
+    "number": 146,
+    "level": "One Bee",
+    "word": "distance",
+    "accepted_spellings": [
+      "distance"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the length to be traveled.",
+    "example_sentence": "The distance between the two towns is twenty miles."
+  },
+  {
+    "number": 147,
+    "level": "One Bee",
+    "word": "breeze",
+    "accepted_spellings": [
+      "breeze"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a light, gentle soft-blowing wind.",
+    "example_sentence": "A gentle ocean breeze cooled us off on the hot afternoon."
+  },
+  {
+    "number": 148,
+    "level": "One Bee",
+    "word": "soared",
+    "accepted_spellings": [
+      "soared"
+    ],
+    "part_of_speech": "verb",
+    "definition": "sailed or hovered in the air often at a great height : glided.",
+    "example_sentence": "The eagle soared high above the canyon without flapping its wings."
+  },
+  {
+    "number": 149,
+    "level": "One Bee",
+    "word": "frazzled",
+    "accepted_spellings": [
+      "frazzled"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "reduced to a state of extreme physical or nervous fatigue.",
+    "example_sentence": "After studying all night, the exhausted student looked frazzled."
+  },
+  {
+    "number": 150,
+    "level": "One Bee",
+    "word": "bamboo",
+    "accepted_spellings": [
+      "bamboo"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a large woody plant having hollow stems that are so hard and durable as to be used for furniture and the young shoots of which are utilized as food.",
+    "example_sentence": "Giant pandas eat tender bamboo shoots every day."
+  },
+  {
+    "number": 151,
+    "level": "Two Bee",
+    "word": "buttons",
+    "accepted_spellings": [
+      "buttons"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "disks or devices of other shapes that are used as fasteners on clothing or upholstery by passing them through a hole or loop.",
+    "example_sentence": "Two buttons fell off his winter coat."
+  },
+  {
+    "number": 152,
+    "level": "Two Bee",
+    "word": "cuddle",
+    "accepted_spellings": [
+      "cuddle"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to hold close for warmth or comfort or in affection : to hug.",
+    "example_sentence": "The toddler likes to cuddle with her favorite stuffed bear."
+  },
+  {
+    "number": 153,
+    "level": "Two Bee",
+    "word": "puffy",
+    "accepted_spellings": [
+      "puffy"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "swollen or tending to swell in size : bloated.",
+    "example_sentence": "White puffy clouds drifted slowly across the blue sky."
+  },
+  {
+    "number": 154,
+    "level": "Two Bee",
+    "word": "tiptoed",
+    "accepted_spellings": [
+      "tiptoed"
+    ],
+    "part_of_speech": "verb",
+    "definition": "proceeded quietly or cautiously walking on or as if walking on the ends of the feet.",
+    "example_sentence": "She tiptoed down the hallway so she would not wake the baby."
+  },
+  {
+    "number": 155,
+    "level": "Two Bee",
+    "word": "clever",
+    "accepted_spellings": [
+      "clever"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "having mental quickness or intelligence.",
+    "example_sentence": "The clever fox found a way to sneak past the guard dog."
+  },
+  {
+    "number": 156,
+    "level": "Two Bee",
+    "word": "basement",
+    "accepted_spellings": [
+      "basement"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the part of a building that is either completely or partly below the ground level.",
+    "example_sentence": "We stored old holiday decorations in the basement."
+  },
+  {
+    "number": 157,
+    "level": "Two Bee",
+    "word": "burlap",
+    "accepted_spellings": [
+      "burlap"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a coarse heavy plain-woven fabric typically made from hemp or jute that is used for bagging and wrapping items.",
+    "example_sentence": "Potatoes were packed inside rough brown burlap sacks."
+  },
+  {
+    "number": 158,
+    "level": "Two Bee",
+    "word": "wetlands",
+    "accepted_spellings": [
+      "wetlands"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "lands containing much soil moisture, such as a swamp or bog.",
+    "example_sentence": "Frogs and herons thrive in protected marsh wetlands."
+  },
+  {
+    "number": 159,
+    "level": "Two Bee",
+    "word": "invite",
+    "accepted_spellings": [
+      "invite"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to request the presence or participation of : to solicit the company of : to ask.",
+    "example_sentence": "Don't forget to invite your cousins to the birthday party."
+  },
+  {
+    "number": 160,
+    "level": "Two Bee",
+    "word": "butterflies",
+    "accepted_spellings": [
+      "butterflies"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "slender-bodied diurnal insects that have very large broad wings which are often strikingly colored and patterned.",
+    "example_sentence": "Monarch butterflies migrate thousands of miles each autumn."
+  },
+  {
+    "number": 161,
+    "level": "Two Bee",
+    "word": "kelp",
+    "accepted_spellings": [
+      "kelp"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a mass or growth of large seaweeds.",
+    "example_sentence": "Sea otters often wrap themselves in giant kelp while sleeping."
+  },
+  {
+    "number": 162,
+    "level": "Two Bee",
+    "word": "property",
+    "accepted_spellings": [
+      "property"
+    ],
+    "part_of_speech": "noun",
+    "definition": "something that may be owned or possessed; specifically : a piece of real estate.",
+    "example_sentence": "A tall wooden fence marks the edge of their property."
+  },
+  {
+    "number": 163,
+    "level": "Two Bee",
+    "word": "carefully",
+    "accepted_spellings": [
+      "carefully"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "with attention to precision or to details : cautiously.",
+    "example_sentence": "Measure the flour carefully before adding it to the batter."
+  },
+  {
+    "number": 164,
+    "level": "Two Bee",
+    "word": "sniffling",
+    "accepted_spellings": [
+      "sniffling"
+    ],
+    "part_of_speech": "verb",
+    "definition": "drawing air noisily up the nose repeatedly to prevent mucus running from the nose (as in a cold).",
+    "example_sentence": "He kept sniffling during class because of his spring allergies."
+  },
+  {
+    "number": 165,
+    "level": "Two Bee",
+    "word": "beneath",
+    "accepted_spellings": [
+      "beneath"
+    ],
+    "part_of_speech": "preposition",
+    "definition": "immediately under.",
+    "example_sentence": "Look beneath the couch cushion for the missing remote."
+  },
+  {
+    "number": 166,
+    "level": "Two Bee",
+    "word": "tractor",
+    "accepted_spellings": [
+      "tractor"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a usually four-wheeled vehicle used mainly on farms to pull or drive equipment.",
+    "example_sentence": "The farmer drove a green tractor to plow the cornfield."
+  },
+  {
+    "number": 167,
+    "level": "Two Bee",
+    "word": "permit",
+    "accepted_spellings": [
+      "permit"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to consent to expressly or formally.",
+    "example_sentence": "Park rules do not permit campfires during dry weather."
+  },
+  {
+    "number": 168,
+    "level": "Two Bee",
+    "word": "awning",
+    "accepted_spellings": [
+      "awning"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a usually canvas rooflike cover extended over a place as a shelter from the sun, rain, or wind.",
+    "example_sentence": "A striped canvas awning shaded the bakery's front window."
+  },
+  {
+    "number": 169,
+    "level": "Two Bee",
+    "word": "fickle",
+    "accepted_spellings": [
+      "fickle"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "given to ready change, inconstancy, whimsical choice, or unpredictable variability.",
+    "example_sentence": "Fickle spring weather can switch from sunshine to snow in an hour."
+  },
+  {
+    "number": 170,
+    "level": "Two Bee",
+    "word": "relief",
+    "accepted_spellings": [
+      "relief"
+    ],
+    "part_of_speech": "noun",
+    "definition": "removal or lightening of something oppressive, painful, or distressing.",
+    "example_sentence": "Cool water brought instant relief to his sunburned shoulders."
+  },
+  {
+    "number": 171,
+    "level": "Two Bee",
+    "word": "lunar",
+    "accepted_spellings": [
+      "lunar"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of, taking place on, or relating to the moon.",
+    "example_sentence": "Astronauts studied rocks collected from the lunar surface."
+  },
+  {
+    "number": 172,
+    "level": "Two Bee",
+    "word": "boycotting",
+    "accepted_spellings": [
+      "boycotting"
+    ],
+    "part_of_speech": "verb",
+    "definition": "withholding social or business dealings from (a person, employer, or a nation) as an expression of disapproval or means of coercion.",
+    "example_sentence": "Customers organized by boycotting the store over unfair prices."
+  },
+  {
+    "number": 173,
+    "level": "Two Bee",
+    "word": "molten",
+    "accepted_spellings": [
+      "molten"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "fused or liquefied by heat : melted.",
+    "example_sentence": "Molten lava flowed slowly down the side of the volcano."
+  },
+  {
+    "number": 174,
+    "level": "Two Bee",
+    "word": "elite",
+    "accepted_spellings": [
+      "elite"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "choice, superior, select.",
+    "example_sentence": "Only elite athletes qualify to compete in the Olympic Games."
+  },
+  {
+    "number": 175,
+    "level": "Two Bee",
+    "word": "woven",
+    "accepted_spellings": [
+      "woven"
+    ],
+    "part_of_speech": "verb",
+    "definition": "formed by interlacing strands, such as cloth.",
+    "example_sentence": "The colorful rug was woven on a traditional wooden loom."
+  },
+  {
+    "number": 176,
+    "level": "Two Bee",
+    "word": "proclaim",
+    "accepted_spellings": [
+      "proclaim"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to declare openly or publicly.",
+    "example_sentence": "The mayor will proclaim next Friday as Community Service Day."
+  },
+  {
+    "number": 177,
+    "level": "Two Bee",
+    "word": "thimble",
+    "accepted_spellings": [
+      "thimble"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a cuplike cover made usually of metal or plastic with a pitted surface and used to protect the end of a finger when pushing a needle through material.",
+    "example_sentence": "She wore a metal thimble to protect her finger while sewing."
+  },
+  {
+    "number": 178,
+    "level": "Two Bee",
+    "word": "custody",
+    "accepted_spellings": [
+      "custody"
+    ],
+    "part_of_speech": "noun",
+    "definition": "protection, care, maintenance, and tuition : guardianship.",
+    "example_sentence": "The museum took custody of the rare ancient artifacts."
+  },
+  {
+    "number": 179,
+    "level": "Two Bee",
+    "word": "granola",
+    "accepted_spellings": [
+      "granola"
+    ],
+    "part_of_speech": "noun",
+    "definition": "rolled oats mixed with other ingredients (such as brown sugar, raisins, coconut and nuts) and eaten for breakfast or as a snack.",
+    "example_sentence": "He topped his yogurt with crunchy granola and fresh berries."
+  },
+  {
+    "number": 180,
+    "level": "Two Bee",
+    "word": "warrior",
+    "accepted_spellings": [
+      "warrior"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a human engaged or experienced in battle or the close combat typical of ancient or medieval times.",
+    "example_sentence": "The medieval warrior wore heavy armor into battle."
+  },
+  {
+    "number": 181,
+    "level": "Two Bee",
+    "word": "rigid",
+    "accepted_spellings": [
+      "rigid"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "very firm rather than pliant in composition or structure : lacking flexibility.",
+    "example_sentence": "Cardboard is much more rigid than a thin sheet of notebook paper."
+  },
+  {
+    "number": 182,
+    "level": "Two Bee",
+    "word": "fierce",
+    "accepted_spellings": [
+      "fierce"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "violently hostile or aggressive in temperament.",
+    "example_sentence": "A fierce windstorm knocked down branches across the neighborhood."
+  },
+  {
+    "number": 183,
+    "level": "Two Bee",
+    "word": "laughter",
+    "accepted_spellings": [
+      "laughter"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the sound of air being expelled from the lungs in the expression of an emotion (such as joy).",
+    "example_sentence": "Loud laughter filled the room during the comedy show."
+  },
+  {
+    "number": 184,
+    "level": "Two Bee",
+    "word": "salary",
+    "accepted_spellings": [
+      "salary"
+    ],
+    "part_of_speech": "noun",
+    "definition": "fixed compensation paid regularly for services.",
+    "example_sentence": "Her new job offers a higher annual salary."
+  },
+  {
+    "number": 185,
+    "level": "Two Bee",
+    "word": "disappear",
+    "accepted_spellings": [
+      "disappear"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to cause to pass from view either suddenly or gradually.",
+    "example_sentence": "Watch the magician make the coin disappear into thin air."
+  },
+  {
+    "number": 186,
+    "level": "Two Bee",
+    "word": "hurdler",
+    "accepted_spellings": [
+      "hurdler"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one that runs in a track event in which artificial barriers must be leaped.",
+    "example_sentence": "The hurdler cleared every barrier on the track without stumbling."
+  },
+  {
+    "number": 187,
+    "level": "Two Bee",
+    "word": "lounge",
+    "accepted_spellings": [
+      "lounge"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to act or move idly or lazily : to stand, sit, or recline indolently.",
+    "example_sentence": "On weekends, we like to lounge in hammocks under the trees."
+  },
+  {
+    "number": 188,
+    "level": "Two Bee",
+    "word": "jovial",
+    "accepted_spellings": [
+      "jovial"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "characterized by or showing marked good humor especially as exhibited in mirth, hilarity, or conviviality.",
+    "example_sentence": "Everyone enjoyed the host's jovial personality at the party."
+  },
+  {
+    "number": 189,
+    "level": "Two Bee",
+    "word": "inferior",
+    "accepted_spellings": [
+      "inferior"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of poor quality : second-rate.",
+    "example_sentence": "Cheap shoes made of inferior materials wear out quickly."
+  },
+  {
+    "number": 190,
+    "level": "Two Bee",
+    "word": "December",
+    "accepted_spellings": [
+      "December"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the 12th month.",
+    "example_sentence": "December is the final month of the calendar year."
+  },
+  {
+    "number": 191,
+    "level": "Two Bee",
+    "word": "duration",
+    "accepted_spellings": [
+      "duration"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a portion of time which is measurable or during which something exists, lasts, or is in progress.",
+    "example_sentence": "Please remain seated for the entire duration of the flight."
+  },
+  {
+    "number": 192,
+    "level": "Two Bee",
+    "word": "dictionary",
+    "accepted_spellings": [
+      "dictionary"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a reference source in print or electronic form containing words usually alphabetically arranged along with information about their forms, pronunciations, functions, etymologies, meanings, and syntactical and idiomatic uses.",
+    "example_sentence": "Look up unfamiliar words in a dictionary to check their spelling."
+  },
+  {
+    "number": 193,
+    "level": "Two Bee",
+    "word": "business",
+    "accepted_spellings": [
+      "business"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a place where a commercial or industrial enterprise is carried on.",
+    "example_sentence": "Their family owns a small printing business on Main Street."
+  },
+  {
+    "number": 194,
+    "level": "Two Bee",
+    "word": "reinstate",
+    "accepted_spellings": [
+      "reinstate"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to place again (as in possession or in a former position).",
+    "example_sentence": "The principal agreed to reinstate the club after reviewing their plan."
+  },
+  {
+    "number": 195,
+    "level": "Two Bee",
+    "word": "examine",
+    "accepted_spellings": [
+      "examine"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to look over : to inspect visually or by use of other senses.",
+    "example_sentence": "Doctors examine patients carefully before making a diagnosis."
+  },
+  {
+    "number": 196,
+    "level": "Two Bee",
+    "word": "versus",
+    "accepted_spellings": [
+      "versus"
+    ],
+    "part_of_speech": "preposition",
+    "definition": "against.",
+    "example_sentence": "Tonight's championship game pits the Tigers versus the Bears."
+  },
+  {
+    "number": 197,
+    "level": "Two Bee",
+    "word": "lullaby",
+    "accepted_spellings": [
+      "lullaby"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a song to quiet children or soothe them to sleep.",
+    "example_sentence": "She hummed a gentle lullaby to help the baby fall asleep."
+  },
+  {
+    "number": 198,
+    "level": "Two Bee",
+    "word": "opposite",
+    "accepted_spellings": [
+      "opposite"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "utterly different : contrary.",
+    "example_sentence": "Hot and cold are opposite temperatures."
+  },
+  {
+    "number": 199,
+    "level": "Two Bee",
+    "word": "tissues",
+    "accepted_spellings": [
+      "tissues"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "thin gauzy papers.",
+    "example_sentence": "Keep a box of soft tissues on your desk during allergy season."
+  },
+  {
+    "number": 200,
+    "level": "Two Bee",
+    "word": "marlin",
+    "accepted_spellings": [
+      "marlin"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a large oceanic game fish : a spearfish.",
+    "example_sentence": "A giant marlin leaped out of the deep blue ocean water."
+  },
+  {
+    "number": 201,
+    "level": "Two Bee",
+    "word": "Halloween",
+    "accepted_spellings": [
+      "Halloween"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the evening of October 31 observed especially by displaying jack-o’- lanterns, dressing up in disguise, and trick-or-treating in the evening.",
+    "example_sentence": "Children wear spooky costumes to go trick-or-treating on Halloween."
+  },
+  {
+    "number": 202,
+    "level": "Two Bee",
+    "word": "compliment",
+    "accepted_spellings": [
+      "compliment"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to pay a formal expression (as by speech, gesture, or ceremony) of esteem, respect, affection, or admiration to.",
+    "example_sentence": "I wanted to compliment him on his well-organized science project."
+  },
+  {
+    "number": 203,
+    "level": "Two Bee",
+    "word": "compromise",
+    "accepted_spellings": [
+      "compromise"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to come to a settlement or agreement by mutual concession.",
+    "example_sentence": "Both teams reached a fair compromise on the practice schedule."
+  },
+  {
+    "number": 204,
+    "level": "Two Bee",
+    "word": "incident",
+    "accepted_spellings": [
+      "incident"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an uncommon happening.",
+    "example_sentence": "The minor incident on the highway caused only a brief delay."
+  },
+  {
+    "number": 205,
+    "level": "Two Bee",
+    "word": "Japanese",
+    "accepted_spellings": [
+      "Japanese"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "characteristic of a country in eastern Asia made up of islands in the western Pacific.",
+    "example_sentence": "We ate delicious Japanese noodles for lunch today."
+  },
+  {
+    "number": 206,
+    "level": "Two Bee",
+    "word": "investment",
+    "accepted_spellings": [
+      "investment"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the commitment of something other than money to a long-term interest or project.",
+    "example_sentence": "Learning to play the violin takes a big investment of practice time."
+  },
+  {
+    "number": 207,
+    "level": "Two Bee",
+    "word": "bifocals",
+    "accepted_spellings": [
+      "bifocals"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "eyeglasses with lenses having one part that corrects for near vision and one for distant vision.",
+    "example_sentence": "Grandpa wears bifocals so he can read menus and see road signs."
+  },
+  {
+    "number": 208,
+    "level": "Two Bee",
+    "word": "cutlery",
+    "accepted_spellings": [
+      "cutlery"
+    ],
+    "part_of_speech": "noun",
+    "definition": "tools used to cut, serve, and eat food.",
+    "example_sentence": "Set the forks, knives, and spoons with the rest of the cutlery."
+  },
+  {
+    "number": 209,
+    "level": "Two Bee",
+    "word": "chisel",
+    "accepted_spellings": [
+      "chisel"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a tool consisting of a metal bar with a sharpened edge at one end used for working on the surface of materials by chipping or carving.",
+    "example_sentence": "The woodworker used a sharp chisel to carve the chair leg."
+  },
+  {
+    "number": 210,
+    "level": "Two Bee",
+    "word": "fundraiser",
+    "accepted_spellings": [
+      "fundraiser"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an event or campaign organized to collect or gather money.",
+    "example_sentence": "Our school held a bake sale fundraiser to buy new band uniforms."
+  },
+  {
+    "number": 211,
+    "level": "Two Bee",
+    "word": "geologist",
+    "accepted_spellings": [
+      "geologist"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a specialist in the history of Earth and its life especially as recorded in rocks.",
+    "example_sentence": "A geologist studies rock layers to learn about Earth's history."
+  },
+  {
+    "number": 212,
+    "level": "Two Bee",
+    "word": "bellowed",
+    "accepted_spellings": [
+      "bellowed"
+    ],
+    "part_of_speech": "verb",
+    "definition": "made a loud deep hollow prolonged sound.",
+    "example_sentence": "The bull bellowed loudly across the pasture."
+  },
+  {
+    "number": 213,
+    "level": "Two Bee",
+    "word": "organism",
+    "accepted_spellings": [
+      "organism"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a living being.",
+    "example_sentence": "Every living organism needs water and energy to survive."
+  },
+  {
+    "number": 214,
+    "level": "Two Bee",
+    "word": "quail",
+    "accepted_spellings": [
+      "quail"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a migratory game bird of Europe, Asia, and Africa that is about seven inches long.",
+    "example_sentence": "A small quail scurried across the dirt road with its chicks."
+  },
+  {
+    "number": 215,
+    "level": "Two Bee",
+    "word": "atmosphere",
+    "accepted_spellings": [
+      "atmosphere"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the whole mass of air surrounding the earth.",
+    "example_sentence": "Earth's atmosphere protects us from harmful solar radiation."
+  },
+  {
+    "number": 216,
+    "level": "Two Bee",
+    "word": "disappointment",
+    "accepted_spellings": [
+      "disappointment"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the act or an instance of failing to come up to expectations : the state or condition of being defeated in expectation or hope.",
+    "example_sentence": "Rain cancellation was a major disappointment for the campers."
+  },
+  {
+    "number": 217,
+    "level": "Two Bee",
+    "word": "truant",
+    "accepted_spellings": [
+      "truant"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "absent from school without permission.",
+    "example_sentence": "The truant student skipped afternoon classes to go to the arcade."
+  },
+  {
+    "number": 218,
+    "level": "Two Bee",
+    "word": "pamphlet",
+    "accepted_spellings": [
+      "pamphlet"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an unbound publication with a small number of pages.",
+    "example_sentence": "Pick up a free pamphlet at the visitor center for trail maps."
+  },
+  {
+    "number": 219,
+    "level": "Two Bee",
+    "word": "helium",
+    "accepted_spellings": [
+      "helium"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a very light colorless inert gas used for diluting oxygen, inflating balloons, and in many chemical and metallurgical processes.",
+    "example_sentence": "Party balloons float toward the ceiling when filled with helium."
+  },
+  {
+    "number": 220,
+    "level": "Two Bee",
+    "word": "suggested",
+    "accepted_spellings": [
+      "suggested"
+    ],
+    "part_of_speech": "verb",
+    "definition": "put an idea or proposition into the mind.",
+    "example_sentence": "My teacher suggested reading two chapters every night."
+  },
+  {
+    "number": 221,
+    "level": "Two Bee",
+    "word": "chimpanzees",
+    "accepted_spellings": [
+      "chimpanzees"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "anthropoid apes of equatorial Africa that are smaller and more arboreal than the gorillas.",
+    "example_sentence": "Chimpanzees use sticks as tools to gather insects in the wild."
+  },
+  {
+    "number": 222,
+    "level": "Two Bee",
+    "word": "desperate",
+    "accepted_spellings": [
+      "desperate"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "arising from or indicative of extreme need or pressure of circumstance.",
+    "example_sentence": "Lost hikers sent out a desperate signal for help before dark."
+  },
+  {
+    "number": 223,
+    "level": "Two Bee",
+    "word": "annoyance",
+    "accepted_spellings": [
+      "annoyance"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a source of irritation.",
+    "example_sentence": "Constant buzzing from a mosquito is a major annoyance."
+  },
+  {
+    "number": 224,
+    "level": "Two Bee",
+    "word": "interruption",
+    "accepted_spellings": [
+      "interruption"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an act of preventing (one) from proceeding by intrusive or interpolated comment or action.",
+    "example_sentence": "She finished her speech without a single interruption."
+  },
+  {
+    "number": 225,
+    "level": "Two Bee",
+    "word": "concentrate",
+    "accepted_spellings": [
+      "concentrate"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to bring or direct toward a common center or objective : to focus.",
+    "example_sentence": "Turn off the television so you can concentrate on studying."
+  },
+  {
+    "number": 226,
+    "level": "Two Bee",
+    "word": "piñata",
+    "accepted_spellings": [
+      "piñata"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a decorated vessel (as of papier-mâché) filled with candies, fruits, and gifts and hung up to be broken with sticks by blindfolded persons as part of especially Latin-American festivities.",
+    "example_sentence": "Blindfolded children took turns swinging a stick at the piñata."
+  },
+  {
+    "number": 227,
+    "level": "Two Bee",
+    "word": "territory",
+    "accepted_spellings": [
+      "territory"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a geographical region that belongs to or is controlled by a political authority.",
+    "example_sentence": "Explorers mapped the uncharted territory beyond the mountains."
+  },
+  {
+    "number": 228,
+    "level": "Two Bee",
+    "word": "stragglers",
+    "accepted_spellings": [
+      "stragglers"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "ones that depart from the company to which they belong or from the direct or proper course.",
+    "example_sentence": "The tour guide waited for stragglers to catch up with the group."
+  },
+  {
+    "number": 229,
+    "level": "Two Bee",
+    "word": "albino",
+    "accepted_spellings": [
+      "albino"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any organism exhibiting deficient pigmentation.",
+    "example_sentence": "An albino squirrel has pure white fur and pink eyes."
+  },
+  {
+    "number": 230,
+    "level": "Two Bee",
+    "word": "ridiculous",
+    "accepted_spellings": [
+      "ridiculous"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "unworthy of serious consideration : absurd : comical : preposterous.",
+    "example_sentence": "Wearing flip-flops in a blizzard is a ridiculous idea."
+  },
+  {
+    "number": 231,
+    "level": "Two Bee",
+    "word": "monorail",
+    "accepted_spellings": [
+      "monorail"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a single track for railway cars that usually sit over it or hang suspended from it.",
+    "example_sentence": "Visitors rode an elevated monorail around the amusement park."
+  },
+  {
+    "number": 232,
+    "level": "Two Bee",
+    "word": "exploratory",
+    "accepted_spellings": [
+      "exploratory"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "serving in or intended for an act or an instance of making a first or preliminary study of.",
+    "example_sentence": "Scientists conducted an exploratory study before launching the trial."
+  },
+  {
+    "number": 233,
+    "level": "Two Bee",
+    "word": "indigo",
+    "accepted_spellings": [
+      "indigo"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a dark grayish blue color.",
+    "example_sentence": "Denim jeans are traditionally dyed a deep indigo blue."
+  },
+  {
+    "number": 234,
+    "level": "Two Bee",
+    "word": "bratwurst",
+    "accepted_spellings": [
+      "bratwurst"
+    ],
+    "part_of_speech": "noun",
+    "definition": "fresh pork sausage for frying or grilling.",
+    "example_sentence": "They grilled juicy bratwurst sausages at the neighborhood cookout."
+  },
+  {
+    "number": 235,
+    "level": "Two Bee",
+    "word": "alphabetical",
+    "accepted_spellings": [
+      "alphabetical"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "proceeding according to the order of the letters of a language arranged in a customary order.",
+    "example_sentence": "Arrange the student names in alphabetical order by last name."
+  },
+  {
+    "number": 236,
+    "level": "Two Bee",
+    "word": "integrity",
+    "accepted_spellings": [
+      "integrity"
+    ],
+    "part_of_speech": "noun",
+    "definition": "strict adherence to a code of moral values : incorruptibility.",
+    "example_sentence": "A leader with integrity always does what is right and honest."
+  },
+  {
+    "number": 237,
+    "level": "Two Bee",
+    "word": "Oregon",
+    "accepted_spellings": [
+      "Oregon"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a state in the northwestern part of the U.S.",
+    "example_sentence": "Crater Lake National Park is located in southern Oregon."
+  },
+  {
+    "number": 238,
+    "level": "Two Bee",
+    "word": "rebuttal",
+    "accepted_spellings": [
+      "rebuttal"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the act of contradicting.",
+    "example_sentence": "The debater delivered a strong rebuttal to her opponent's claim."
+  },
+  {
+    "number": 239,
+    "level": "Two Bee",
+    "word": "prejudice",
+    "accepted_spellings": [
+      "prejudice"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an irrational attitude of animosity or hostility focused against a person, a group of people, a race, or their supposed characteristics.",
+    "example_sentence": "Fair laws protect citizens from prejudice and unfair treatment."
+  },
+  {
+    "number": 240,
+    "level": "Two Bee",
+    "word": "solidarity",
+    "accepted_spellings": [
+      "solidarity"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an entire union of interests and responsibilities in a group.",
+    "example_sentence": "Workers marched together in solidarity to support better safety rules."
+  },
+  {
+    "number": 241,
+    "level": "Two Bee",
+    "word": "calico",
+    "accepted_spellings": [
+      "calico"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a blotched or spotted animal.",
+    "example_sentence": "Our neighbor adopted a spotted calico cat from the shelter."
+  },
+  {
+    "number": 242,
+    "level": "Two Bee",
+    "word": "sputnik",
+    "accepted_spellings": [
+      "sputnik"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a man-made object or vehicle intended to orbit Earth, the Moon, or other celestial body and usually instrumented for the transmission of space data.",
+    "example_sentence": "In 1957, sputnik became the first artificial satellite to orbit Earth."
+  },
+  {
+    "number": 243,
+    "level": "Two Bee",
+    "word": "cartridge",
+    "accepted_spellings": [
+      "cartridge"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a case for holding integrated circuits containing a computer program.",
+    "example_sentence": "Blow dust off the game cartridge before inserting it into the console."
+  },
+  {
+    "number": 244,
+    "level": "Two Bee",
+    "word": "segregation",
+    "accepted_spellings": [
+      "segregation"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the separation of a group of people based on their race, class, or ethnic group by such means as restricting where they live, the people with whom they interact, and which schools they can attend.",
+    "example_sentence": "Civil rights leaders fought bravely to end racial segregation."
+  },
+  {
+    "number": 245,
+    "level": "Two Bee",
+    "word": "tortillas",
+    "accepted_spellings": [
+      "tortillas"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "round thin cakes of unleavened cornmeal bread usually eaten hot with a topping or filling that may include ground meat, cheese, and any of various sauces.",
+    "example_sentence": "Warm corn tortillas were wrapped in a clean cloth towel."
+  },
+  {
+    "number": 246,
+    "level": "Two Bee",
+    "word": "civilian",
+    "accepted_spellings": [
+      "civilian"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a resident of a country who is not on active duty in one of the armed forces.",
+    "example_sentence": "After retiring from the navy, he returned to civilian life."
+  },
+  {
+    "number": 247,
+    "level": "Two Bee",
+    "word": "fertilizer",
+    "accepted_spellings": [
+      "fertilizer",
+      "fertiliser"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a substance used to enrich soil.",
+    "example_sentence": "Gardeners mix fertilizer into the soil to help vegetables grow."
+  },
+  {
+    "number": 248,
+    "level": "Two Bee",
+    "word": "apprentice",
+    "accepted_spellings": [
+      "apprentice"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a person who is in training to learn a trade from a skilled worker.",
+    "example_sentence": "A young apprentice learned cabinetmaking from a master carpenter."
+  },
+  {
+    "number": 249,
+    "level": "Two Bee",
+    "word": "synthetic",
+    "accepted_spellings": [
+      "synthetic"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "produced by artificial processes : man-made.",
+    "example_sentence": "Nylon and polyester are synthetic fabrics made in factories."
+  },
+  {
+    "number": 250,
+    "level": "Two Bee",
+    "word": "Caesar",
+    "accepted_spellings": [
+      "Caesar"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a powerful ruler : a dictator.",
+    "example_sentence": "The ancient empire was ruled by an all-powerful Caesar."
+  },
+  {
+    "number": 251,
+    "level": "Two Bee",
+    "word": "sorceress",
+    "accepted_spellings": [
+      "sorceress"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a woman who practices black magic.",
+    "example_sentence": "In the fairy tale, an evil sorceress cast a sleeping spell."
+  },
+  {
+    "number": 252,
+    "level": "Two Bee",
+    "word": "glamorous",
+    "accepted_spellings": [
+      "glamorous"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "characterized by bewitching intangible irresistibly magnetic charm.",
+    "example_sentence": "Movie stars walked the red carpet in glamorous evening gowns."
+  },
+  {
+    "number": 253,
+    "level": "Two Bee",
+    "word": "salamanders",
+    "accepted_spellings": [
+      "salamanders"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "small amphibians that resemble lizards, are covered with a soft soft moist skin, live in moist dark places, and feed on small animals such as aquatic worms and insects.",
+    "example_sentence": "Spotted salamanders hide beneath damp logs near forest streams."
+  },
+  {
+    "number": 254,
+    "level": "Two Bee",
+    "word": "suspension",
+    "accepted_spellings": [
+      "suspension"
+    ],
+    "part_of_speech": "noun",
+    "definition": "temporary forced withdrawal from the exercise of office, powers, or privileges as a member or communicant.",
+    "example_sentence": "Breaking team rules resulted in a two-game suspension."
+  },
+  {
+    "number": 255,
+    "level": "Two Bee",
+    "word": "singularity",
+    "accepted_spellings": [
+      "singularity"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an unusual manifestation or eccentricity in manner or behavior.",
+    "example_sentence": "Her bold fashion singularity made her stand out in every crowd."
+  },
+  {
+    "number": 256,
+    "level": "Two Bee",
+    "word": "fictitious",
+    "accepted_spellings": [
+      "fictitious"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of, relating to, suggestive of, or being an intentional fabrication.",
+    "example_sentence": "The author invented a fictitious town as the setting for her novel."
+  },
+  {
+    "number": 257,
+    "level": "Two Bee",
+    "word": "convertible",
+    "accepted_spellings": [
+      "convertible"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an automobile having a top that may be folded back, lowered, or removed.",
+    "example_sentence": "They lowered the roof of the convertible to enjoy the sunshine."
+  },
+  {
+    "number": 258,
+    "level": "Two Bee",
+    "word": "snarkiness",
+    "accepted_spellings": [
+      "snarkiness"
+    ],
+    "part_of_speech": "noun",
+    "definition": "sarcastic, impertinent, or irreverent manner or tone.",
+    "example_sentence": "His snarkiness during the meeting annoyed his coworkers."
+  },
+  {
+    "number": 259,
+    "level": "Two Bee",
+    "word": "battalion",
+    "accepted_spellings": [
+      "battalion"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a considerable body of troops organized to act together : an army.",
+    "example_sentence": "A battalion of soldiers marched across the training field."
+  },
+  {
+    "number": 260,
+    "level": "Two Bee",
+    "word": "collateral",
+    "accepted_spellings": [
+      "collateral"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not resulting directly from an action or cause : indirect.",
+    "example_sentence": "Severe flooding was a collateral effect of the coastal hurricane."
+  },
+  {
+    "number": 261,
+    "level": "Two Bee",
+    "word": "initiation",
+    "accepted_spellings": [
+      "initiation"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the rites or ceremonies with which one is made a member of a sect or society or is invested with a particular function or status.",
+    "example_sentence": "New members attended an initiation ceremony at the honor society."
+  },
+  {
+    "number": 262,
+    "level": "Two Bee",
+    "word": "mascara",
+    "accepted_spellings": [
+      "mascara"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a cosmetic for covering the eyelashes and eyebrows.",
+    "example_sentence": "She applied waterproof mascara to darken her eyelashes."
+  },
+  {
+    "number": 263,
+    "level": "Two Bee",
+    "word": "perimeter",
+    "accepted_spellings": [
+      "perimeter"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the sum of the lengths of the line segments forming a polygon.",
+    "example_sentence": "Add all four side lengths to find the perimeter of the rectangle."
+  },
+  {
+    "number": 264,
+    "level": "Two Bee",
+    "word": "precedent",
+    "accepted_spellings": [
+      "precedent"
+    ],
+    "part_of_speech": "noun",
+    "definition": "something done or said that may serve as an example or rule to authorize or justify a subsequent act of the same or an analogous kind.",
+    "example_sentence": "The judge's ruling set an important legal precedent."
+  },
+  {
+    "number": 265,
+    "level": "Two Bee",
+    "word": "materialize",
+    "accepted_spellings": [
+      "materialize",
+      "materialise"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to come into actual existence.",
+    "example_sentence": "We hoped our travel plans would finally materialize this summer."
+  },
+  {
+    "number": 266,
+    "level": "Two Bee",
+    "word": "magnesium",
+    "accepted_spellings": [
+      "magnesium"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a silver-white malleable metallic element that occurs abundantly in nature.",
+    "example_sentence": "Magnesium is a lightweight metal used in aircraft alloys."
+  },
+  {
+    "number": 267,
+    "level": "Two Bee",
+    "word": "meticulous",
+    "accepted_spellings": [
+      "meticulous"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "commendably thorough or precise : strict.",
+    "example_sentence": "Watchmakers do meticulous work with tiny gears and springs."
+  },
+  {
+    "number": 268,
+    "level": "Two Bee",
+    "word": "haddock",
+    "accepted_spellings": [
+      "haddock"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an important food fish that is usually smaller than the common cod and has a black lateral line and a dark spot just behind the gills.",
+    "example_sentence": "Haddock is a popular Atlantic fish often used in fish-and-chips."
+  },
+  {
+    "number": 269,
+    "level": "Two Bee",
+    "word": "hypothermia",
+    "accepted_spellings": [
+      "hypothermia"
+    ],
+    "part_of_speech": "noun",
+    "definition": "subnormal temperature of the body.",
+    "example_sentence": "Falling into icy water can quickly cause dangerous hypothermia."
+  },
+  {
+    "number": 270,
+    "level": "Two Bee",
+    "word": "optometrist",
+    "accepted_spellings": [
+      "optometrist"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a specialist in the examination of the eye for defects and faults of refraction and the prescription of correctional lenses and exercises but not including the use of drugs or surgery.",
+    "example_sentence": "An optometrist tested my eyesight and prescribed new glasses."
+  },
+  {
+    "number": 271,
+    "level": "Two Bee",
+    "word": "megahertz",
+    "accepted_spellings": [
+      "megahertz"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a unit of frequency equal to one million cycles per second.",
+    "example_sentence": "Radio stations broadcast at frequencies measured in megahertz."
+  },
+  {
+    "number": 272,
+    "level": "Two Bee",
+    "word": "cosmodrome",
+    "accepted_spellings": [
+      "cosmodrome"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a Soviet aerospace center; especially : a Soviet spacecraft launching installation.",
+    "example_sentence": "Rockets launched into orbit from the Baikonur cosmodrome."
+  },
+  {
+    "number": 273,
+    "level": "Two Bee",
+    "word": "arthritis",
+    "accepted_spellings": [
+      "arthritis"
+    ],
+    "part_of_speech": "noun",
+    "definition": "inflammation of one or more joints due to infectious, metabolic, or constitutional causes.",
+    "example_sentence": "Joint pain and stiffness are common symptoms of arthritis."
+  },
+  {
+    "number": 274,
+    "level": "Two Bee",
+    "word": "schnauzer",
+    "accepted_spellings": [
+      "schnauzer"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a dog of a breed of terriers that have a long head with small ears and heavy eyebrows, mustache, beard, and wiry coat.",
+    "example_sentence": "A miniature schnauzer has bushy eyebrows and a wiry gray coat."
+  },
+  {
+    "number": 275,
+    "level": "Two Bee",
+    "word": "insurrection",
+    "accepted_spellings": [
+      "insurrection"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an act or instance of revolting against civil or political authority or against an established government.",
+    "example_sentence": "The army quickly put down the insurrection against the government."
+  },
+  {
+    "number": 276,
+    "level": "Two Bee",
+    "word": "regolith",
+    "accepted_spellings": [
+      "regolith"
+    ],
+    "part_of_speech": "noun",
+    "definition": "unconsolidated residual or transported material that overlies or covers the solid rock in place.",
+    "example_sentence": "Lunar regolith is the layer of loose dust covering the Moon's rock."
+  },
+  {
+    "number": 277,
+    "level": "Two Bee",
+    "word": "pentathlete",
+    "accepted_spellings": [
+      "pentathlete"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one participating in an athletic contest involving participation by each contestant in five different events.",
+    "example_sentence": "A pentathlete trains in five different sports for one competition."
+  },
+  {
+    "number": 278,
+    "level": "Two Bee",
+    "word": "persnickety",
+    "accepted_spellings": [
+      "persnickety"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "excessively meticulous : fussy.",
+    "example_sentence": "The persnickety chef insisted every garnish be placed with tweezers."
+  },
+  {
+    "number": 279,
+    "level": "Two Bee",
+    "word": "fascism",
+    "accepted_spellings": [
+      "fascism"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any program for setting up a centralized autocratic national regime that has severely nationalistic policies, exercises rigid censorship, and forcibly suppresses opposition.",
+    "example_sentence": "Historians study how fascism suppressed free speech in the 1930s."
+  },
+  {
+    "number": 280,
+    "level": "Two Bee",
+    "word": "pheasants",
+    "accepted_spellings": [
+      "pheasants"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "large, often long-tailed, and brilliantly colored birds of mostly terrestrial habits.",
+    "example_sentence": "Colorful male pheasants strutted across the grassy meadow."
+  },
+  {
+    "number": 281,
+    "level": "Two Bee",
+    "word": "predecessor",
+    "accepted_spellings": [
+      "predecessor"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one who comes before in order of time; especially : a person who has previously occupied a position or office to which another has succeeded.",
+    "example_sentence": "The new principal thanked her predecessor for years of service."
+  },
+  {
+    "number": 282,
+    "level": "Two Bee",
+    "word": "Senegal",
+    "accepted_spellings": [
+      "Senegal"
+    ],
+    "part_of_speech": "geographical entry",
+    "definition": "country in western Africa on the Atlantic; a republic of the French Community, formerly a territory of French West Africa.",
+    "example_sentence": "Dakar is the bustling coastal capital of Senegal."
+  },
+  {
+    "number": 283,
+    "level": "Two Bee",
+    "word": "reservoir",
+    "accepted_spellings": [
+      "reservoir"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a place where water is collected and kept in quantity for use when wanted.",
+    "example_sentence": "Rainwater fills the mountain reservoir that supplies our city."
+  },
+  {
+    "number": 284,
+    "level": "Two Bee",
+    "word": "duende",
+    "accepted_spellings": [
+      "duende"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the power to attract through personal magnetism and charm.",
+    "example_sentence": "The flamenco dancer captivated the audience with undeniable duende."
+  },
+  {
+    "number": 285,
+    "level": "Two Bee",
+    "word": "conscious",
+    "accepted_spellings": [
+      "conscious"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "mentally active : fully possessed of one’s mental faculties : awake.",
+    "example_sentence": "Patients remain fully conscious during minor local dental work."
+  },
+  {
+    "number": 286,
+    "level": "Two Bee",
+    "word": "Polaroid",
+    "accepted_spellings": [
+      "Polaroid"
+    ],
+    "part_of_speech": "noun",
+    "definition": "used for a light-polarizing material used especially in eyeglasses and lamps to prevent glare and in various optical devices.",
+    "example_sentence": "Sunglasses made with Polaroid film block blinding glare off water."
+  },
+  {
+    "number": 287,
+    "level": "Two Bee",
+    "word": "carrion",
+    "accepted_spellings": [
+      "carrion"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the decaying flesh of a dead animal.",
+    "example_sentence": "Vultures circle high in the sky searching for carrion to eat."
+  },
+  {
+    "number": 288,
+    "level": "Two Bee",
+    "word": "matrilineal",
+    "accepted_spellings": [
+      "matrilineal"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "relating to, based on, or tracing descent through the maternal line.",
+    "example_sentence": "Inheritance in a matrilineal society passes through the mother's family."
+  },
+  {
+    "number": 289,
+    "level": "Two Bee",
+    "word": "piteously",
+    "accepted_spellings": [
+      "piteously"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a manner deserving mercy or compassion.",
+    "example_sentence": "The lost puppy whimpered piteously outside the closed door."
+  },
+  {
+    "number": 290,
+    "level": "Two Bee",
+    "word": "arnica",
+    "accepted_spellings": [
+      "arnica"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the dried flower head of any herb of a large genus of herbs of the northern hemisphere used for bruises, sprains, and swellings.",
+    "example_sentence": "Athletes sometimes rub arnica gel onto sore bruises and sprains."
+  },
+  {
+    "number": 291,
+    "level": "Two Bee",
+    "word": "elliptical",
+    "accepted_spellings": [
+      "elliptical"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of, relating to, or shaped like an elongated circle.",
+    "example_sentence": "Planets orbit the sun along slightly elliptical paths."
+  },
+  {
+    "number": 292,
+    "level": "Two Bee",
+    "word": "glaucoma",
+    "accepted_spellings": [
+      "glaucoma"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a disease of the eye marked by increased pressure within the eyeball that damages the optic disk and results in gradual loss of vision and ultimate blindness.",
+    "example_sentence": "Regular eye exams help detect glaucoma before vision loss occurs."
+  },
+  {
+    "number": 293,
+    "level": "Two Bee",
+    "word": "iridium",
+    "accepted_spellings": [
+      "iridium"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a heavy silver-white metallic element that is used especially in hardening platinum for alloys suitable for surgical instruments and jewelry.",
+    "example_sentence": "Iridium is a rare, dense metal resistant to corrosion."
+  },
+  {
+    "number": 294,
+    "level": "Two Bee",
+    "word": "adrenaline",
+    "accepted_spellings": [
+      "adrenaline"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a blood-pressure-raising hormone of the medulla of the glands adjacent to the kidneys, used chiefly as a heart stimulant.",
+    "example_sentence": "A surge of adrenaline gave him energy during the final sprint."
+  },
+  {
+    "number": 295,
+    "level": "Two Bee",
+    "word": "cemetery",
+    "accepted_spellings": [
+      "cemetery"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a graveyard : a burial ground.",
+    "example_sentence": "We placed fresh flowers on our ancestor's grave at the cemetery."
+  },
+  {
+    "number": 296,
+    "level": "Two Bee",
+    "word": "staccato",
+    "accepted_spellings": [
+      "staccato"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "marked by short clear-cut playing or singing of tones or chords.",
+    "example_sentence": "The violinist played a crisp staccato passage of short notes."
+  },
+  {
+    "number": 297,
+    "level": "Two Bee",
+    "word": "rendezvous",
+    "accepted_spellings": [
+      "rendezvous"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a meeting at an appointed place and time.",
+    "example_sentence": "The spies planned a midnight rendezvous at the train station."
+  },
+  {
+    "number": 298,
+    "level": "Two Bee",
+    "word": "romerillo",
+    "accepted_spellings": [
+      "romerillo"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a South American herb whose flower heads yield a yellow dye.",
+    "example_sentence": "Weavers boiled romerillo blossoms to dye wool a bright yellow."
+  },
+  {
+    "number": 299,
+    "level": "Two Bee",
+    "word": "dachshund",
+    "accepted_spellings": [
+      "dachshund"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a small dog of a breed of German origin having long drooping ears, commonly a short sleek coat, and the legs short in comparison with the body length.",
+    "example_sentence": "A playful dachshund trotted down the sidewalk on its short legs."
+  },
+  {
+    "number": 300,
+    "level": "Two Bee",
+    "word": "Aeolus",
+    "accepted_spellings": [
+      "Aeolus"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the Greek god of the winds.",
+    "example_sentence": "In Greek myth, Aeolus kept the winds locked inside a cavern."
+  },
+  {
+    "number": 301,
+    "level": "Three Bee",
+    "word": "newt",
+    "accepted_spellings": [
+      "newt"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any of various small semiaquatic salamanders.",
+    "example_sentence": "A bright orange newt crawled over the wet moss near the pond."
+  },
+  {
+    "number": 302,
+    "level": "Three Bee",
+    "word": "thrummed",
+    "accepted_spellings": [
+      "thrummed"
+    ],
+    "part_of_speech": "verb",
+    "definition": "sounded with a repeated and often monotonous hum like a vibrating string on an instrument.",
+    "example_sentence": "Raindrops thrummed steadily against the tin cabin roof."
+  },
+  {
+    "number": 303,
+    "level": "Three Bee",
+    "word": "embankment",
+    "accepted_spellings": [
+      "embankment"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a structure (as of earth or gravel) raised usually to prevent water from overflowing a level tract of country, to retain water in a reservoir or a stream in its bed, or to carry a roadway or railroad.",
+    "example_sentence": "Engineers built an earthen embankment to keep the river from flooding."
+  },
+  {
+    "number": 304,
+    "level": "Three Bee",
+    "word": "lapels",
+    "accepted_spellings": [
+      "lapels"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "a turned-back facing usually wide and pointed at the top and tapering to nothing at the bottom that is usually one of a pair along the front edges of a jacket, dress, or coat and extends from the collar or neckline to or toward the waistline.",
+    "example_sentence": "He pinned a small flag onto the lapels of his suit jacket."
+  },
+  {
+    "number": 305,
+    "level": "Three Bee",
+    "word": "generosity",
+    "accepted_spellings": [
+      "generosity"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the quality or state of being very free or openhanded in giving.",
+    "example_sentence": "Her generosity helped fund scholarships for dozens of students."
+  },
+  {
+    "number": 306,
+    "level": "Three Bee",
+    "word": "burnished",
+    "accepted_spellings": [
+      "burnished"
+    ],
+    "part_of_speech": "verb",
+    "definition": "made shiny or lustrous : polished.",
+    "example_sentence": "The silversmith burnished the teapot until it shone brightly."
+  },
+  {
+    "number": 307,
+    "level": "Three Bee",
+    "word": "mortar",
+    "accepted_spellings": [
+      "mortar"
+    ],
+    "part_of_speech": "noun",
+    "definition": "something that binds or holds together.",
+    "example_sentence": "Bricklayers spread wet mortar between rows of red bricks."
+  },
+  {
+    "number": 308,
+    "level": "Three Bee",
+    "word": "unrelenting",
+    "accepted_spellings": [
+      "unrelenting"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not softening, yielding, or swerving in resolution or determination.",
+    "example_sentence": "The unrelenting summer heat lasted for three straight weeks."
+  },
+  {
+    "number": 309,
+    "level": "Three Bee",
+    "word": "wallowing",
+    "accepted_spellings": [
+      "wallowing"
+    ],
+    "part_of_speech": "verb",
+    "definition": "becoming helpless or ineffectual : losing the ability to function naturally or efficiently.",
+    "example_sentence": "Instead of wallowing in regret, she began studying for the retake."
+  },
+  {
+    "number": 310,
+    "level": "Three Bee",
+    "word": "imperial",
+    "accepted_spellings": [
+      "imperial"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of or relating to a state as governing or being supreme over colonies or dependencies.",
+    "example_sentence": "Gold coins bore the profile of the imperial ruler."
+  },
+  {
+    "number": 311,
+    "level": "Three Bee",
+    "word": "persistent",
+    "accepted_spellings": [
+      "persistent"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "continuing in a course of action without regard to opposition or previous failure.",
+    "example_sentence": "Persistent practice helped him master the difficult piano piece."
+  },
+  {
+    "number": 312,
+    "level": "Three Bee",
+    "word": "arsonists",
+    "accepted_spellings": [
+      "arsonists"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "people who deliberately set fire to a building or other property.",
+    "example_sentence": "Investigators arrested two arsonists after the warehouse fire."
+  },
+  {
+    "number": 313,
+    "level": "Three Bee",
+    "word": "mewling",
+    "accepted_spellings": [
+      "mewling"
+    ],
+    "part_of_speech": "verb",
+    "definition": "making whimpering sounds : whining.",
+    "example_sentence": "A hungry newborn kitten was mewling softly in the basket."
+  },
+  {
+    "number": 314,
+    "level": "Three Bee",
+    "word": "generator",
+    "accepted_spellings": [
+      "generator"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a machine by which mechanical energy is changed into electrical energy.",
+    "example_sentence": "A backup generator kept the hospital lights on during the blackout."
+  },
+  {
+    "number": 315,
+    "level": "Three Bee",
+    "word": "dominion",
+    "accepted_spellings": [
+      "dominion"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a territory or country subject to a ruler or under the control of a particular government.",
+    "example_sentence": "The king expanded his dominion across the neighboring islands."
+  },
+  {
+    "number": 316,
+    "level": "Three Bee",
+    "word": "authority",
+    "accepted_spellings": [
+      "authority"
+    ],
+    "part_of_speech": "noun",
+    "definition": "power to require and receive submission : the right to expect obedience.",
+    "example_sentence": "Police officers have the authority to enforce traffic laws."
+  },
+  {
+    "number": 317,
+    "level": "Three Bee",
+    "word": "panoramic",
+    "accepted_spellings": [
+      "panoramic"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of, relating to, or resembling an unobstructed or complete and comprehensive view of a region in every direction.",
+    "example_sentence": "The mountain lookout offered a panoramic view of the entire valley."
+  },
+  {
+    "number": 318,
+    "level": "Three Bee",
+    "word": "doberman",
+    "accepted_spellings": [
+      "doberman"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a short-haired German dog, typically with a black coat.",
+    "example_sentence": "A sleek black doberman stood alert beside its trainer."
+  },
+  {
+    "number": 319,
+    "level": "Three Bee",
+    "word": "lemmings",
+    "accepted_spellings": [
+      "lemmings"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "small rodents that are usually colored tawny yellowish and that are notable for population fluctuations and recurrent mass migrations.",
+    "example_sentence": "Arctic lemmings burrow beneath the snow during freezing winters."
+  },
+  {
+    "number": 320,
+    "level": "Three Bee",
+    "word": "decisively",
+    "accepted_spellings": [
+      "decisively"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a manner having the power of resolving or putting an end to : conclusively.",
+    "example_sentence": "The captain acted decisively to steer the ship clear of the reef."
+  },
+  {
+    "number": 321,
+    "level": "Three Bee",
+    "word": "gauntlets",
+    "accepted_spellings": [
+      "gauntlets"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "gloves designed to protect the hand from injury.",
+    "example_sentence": "Medieval knights wore steel gauntlets to protect their hands."
+  },
+  {
+    "number": 322,
+    "level": "Three Bee",
+    "word": "inanimate",
+    "accepted_spellings": [
+      "inanimate"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not endowed with consciousness or animal life.",
+    "example_sentence": "Rocks and water are inanimate parts of an ecosystem."
+  },
+  {
+    "number": 323,
+    "level": "Three Bee",
+    "word": "frequency",
+    "accepted_spellings": [
+      "frequency"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the fact or condition of occurring at short intervals : occurrence often repeated : common occurrence.",
+    "example_sentence": "The frequency of bus arrivals increases during morning rush hour."
+  },
+  {
+    "number": 324,
+    "level": "Three Bee",
+    "word": "auditory",
+    "accepted_spellings": [
+      "auditory"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of or relating to hearing.",
+    "example_sentence": "Bats rely on sharp auditory signals to navigate in total darkness."
+  },
+  {
+    "number": 325,
+    "level": "Three Bee",
+    "word": "appetizing",
+    "accepted_spellings": [
+      "appetizing"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "appealing to the taste especially in appearance.",
+    "example_sentence": "Freshly baked bread gave off an appetizing aroma."
+  },
+  {
+    "number": 326,
+    "level": "Three Bee",
+    "word": "sentinels",
+    "accepted_spellings": [
+      "sentinels"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "ones that watch or guard : sentries.",
+    "example_sentence": "Armed sentinels stood watch atop the fortress walls all night."
+  },
+  {
+    "number": 327,
+    "level": "Three Bee",
+    "word": "blithely",
+    "accepted_spellings": [
+      "blithely"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a careless or inattentive manner.",
+    "example_sentence": "He blithely tossed his coat on the floor without hanging it up."
+  },
+  {
+    "number": 328,
+    "level": "Three Bee",
+    "word": "self-sufficient",
+    "accepted_spellings": [
+      "self-sufficient"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "able to maintain oneself or itself without outside aid : capable of providing for one’s or its own needs.",
+    "example_sentence": "Solar panels and a well make their off-grid cabin self-sufficient."
+  },
+  {
+    "number": 329,
+    "level": "Three Bee",
+    "word": "prospective",
+    "accepted_spellings": [
+      "prospective"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "likely to be or become.",
+    "example_sentence": "Prospective college students toured the campus with a guide."
+  },
+  {
+    "number": 330,
+    "level": "Three Bee",
+    "word": "subscription",
+    "accepted_spellings": [
+      "subscription"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a purchase by prepayment of the future issues of a publication usually for a fixed period (such as a year).",
+    "example_sentence": "Mom renewed her annual subscription to the science magazine."
+  },
+  {
+    "number": 331,
+    "level": "Three Bee",
+    "word": "tenuous",
+    "accepted_spellings": [
+      "tenuous"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "having little substance or strength : flimsy : weak.",
+    "example_sentence": "His tenuous excuse fell apart under a single question."
+  },
+  {
+    "number": 332,
+    "level": "Three Bee",
+    "word": "conspicuous",
+    "accepted_spellings": [
+      "conspicuous"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "undesirably noticeable by reason of violation of good taste or sense.",
+    "example_sentence": "A neon green hat looked conspicuous in the formal dining room."
+  },
+  {
+    "number": 333,
+    "level": "Three Bee",
+    "word": "preconception",
+    "accepted_spellings": [
+      "preconception"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an idea formed prior to actual knowledge or experience.",
+    "example_sentence": "Try to visit the city without any preconception of what it is like."
+  },
+  {
+    "number": 334,
+    "level": "Three Bee",
+    "word": "procession",
+    "accepted_spellings": [
+      "procession"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a group of people moving along on a particular course especially in a continuous, orderly, often formal or ceremonial way and usually arranged in a long line.",
+    "example_sentence": "A procession of graduates walked slowly into the auditorium."
+  },
+  {
+    "number": 335,
+    "level": "Three Bee",
+    "word": "saxophone",
+    "accepted_spellings": [
+      "saxophone"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a wind instrument that combines the reed mouthpiece of a clarinet with a usually curved conical metal tube made in various sizes.",
+    "example_sentence": "She played a smooth jazz solo on her brass saxophone."
+  },
+  {
+    "number": 336,
+    "level": "Three Bee",
+    "word": "perpendicular",
+    "accepted_spellings": [
+      "perpendicular"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "being or set at right angles to a given line or plane.",
+    "example_sentence": "Two perpendicular lines intersect to form a ninety-degree angle."
+  },
+  {
+    "number": 337,
+    "level": "Three Bee",
+    "word": "hemisphere",
+    "accepted_spellings": [
+      "hemisphere"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a half of the terrestrial globe as divided by the equator or into halves one of which contains Europe, Asia, and Africa and the other the Americas.",
+    "example_sentence": "Australia is located entirely in the Southern Hemisphere."
+  },
+  {
+    "number": 338,
+    "level": "Three Bee",
+    "word": "seminal",
+    "accepted_spellings": [
+      "seminal"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "having the character of an originative power, principle, or source : containing or contributing the seeds of later development.",
+    "example_sentence": "Her seminal research paper changed how scientists study genetics."
+  },
+  {
+    "number": 339,
+    "level": "Three Bee",
+    "word": "canter",
+    "accepted_spellings": [
+      "canter"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to move at or as if at a three-beat gait resembling but smoother and slower than the gallop.",
+    "example_sentence": "The rider urged her horse to canter gracefully around the arena."
+  },
+  {
+    "number": 340,
+    "level": "Three Bee",
+    "word": "torrential",
+    "accepted_spellings": [
+      "torrential"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "relating to or having the character of a rushing stream of water.",
+    "example_sentence": "Torrential rain flooded the streets in less than an hour."
+  },
+  {
+    "number": 341,
+    "level": "Three Bee",
+    "word": "reluctance",
+    "accepted_spellings": [
+      "reluctance"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the quality or state of being hesitant from dislike, doubt, fear, or scruple.",
+    "example_sentence": "He agreed to try sushi despite his initial reluctance."
+  },
+  {
+    "number": 342,
+    "level": "Three Bee",
+    "word": "consulate",
+    "accepted_spellings": [
+      "consulate"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the premises or the residence of an official appointed by or with the authority of a government to reside in a foreign country to represent the interests of citizens of the appointing country.",
+    "example_sentence": "Travelers visited the consulate to replace a lost passport."
+  },
+  {
+    "number": 343,
+    "level": "Three Bee",
+    "word": "cuisine",
+    "accepted_spellings": [
+      "cuisine"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a manner of preparing food : a style of cooking.",
+    "example_sentence": "Thai cuisine is famous for balancing sweet, sour, and spicy flavors."
+  },
+  {
+    "number": 344,
+    "level": "Three Bee",
+    "word": "sauntered",
+    "accepted_spellings": [
+      "sauntered"
+    ],
+    "part_of_speech": "verb",
+    "definition": "walked about idly and in a leisurely manner.",
+    "example_sentence": "Tourists sauntered lazily along the sunny boardwalk."
+  },
+  {
+    "number": 345,
+    "level": "Three Bee",
+    "word": "propeller",
+    "accepted_spellings": [
+      "propeller"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a mechanical device having one or more blades which when rotated about a central shaft produce a forward thrust due to the aerodynamic forces acting upon them.",
+    "example_sentence": "The airplane's front propeller spun rapidly before takeoff."
+  },
+  {
+    "number": 346,
+    "level": "Three Bee",
+    "word": "modish",
+    "accepted_spellings": [
+      "modish"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "fashionable.",
+    "example_sentence": "Boutique windows displayed the latest modish autumn coats."
+  },
+  {
+    "number": 347,
+    "level": "Three Bee",
+    "word": "influenza",
+    "accepted_spellings": [
+      "influenza"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an acute highly contagious infectious virus disease.",
+    "example_sentence": "Getting an annual vaccine helps prevent severe influenza."
+  },
+  {
+    "number": 348,
+    "level": "Three Bee",
+    "word": "juniper",
+    "accepted_spellings": [
+      "juniper"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an evergreen shrub or tree having a prostrate or shrubby habit.",
+    "example_sentence": "Blue berries grew on the prickly evergreen juniper shrub."
+  },
+  {
+    "number": 349,
+    "level": "Three Bee",
+    "word": "settee",
+    "accepted_spellings": [
+      "settee"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a medium-sized sofa with arms and a back.",
+    "example_sentence": "Two guests sat comfortably on the upholstered settee."
+  },
+  {
+    "number": 350,
+    "level": "Three Bee",
+    "word": "unconscious",
+    "accepted_spellings": [
+      "unconscious"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not knowing or perceiving : not aware.",
+    "example_sentence": "He remained unconscious for several minutes after fainting."
+  },
+  {
+    "number": 351,
+    "level": "Three Bee",
+    "word": "odorant",
+    "accepted_spellings": [
+      "odorant",
+      "odourant"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "emitting a scent.",
+    "example_sentence": "Utilities add an odorant chemical so people can detect gas leaks."
+  },
+  {
+    "number": 352,
+    "level": "Three Bee",
+    "word": "palazzo",
+    "accepted_spellings": [
+      "palazzo"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a palace or other large imposing residence.",
+    "example_sentence": "We toured a historic marble palazzo in Venice, Italy."
+  },
+  {
+    "number": 353,
+    "level": "Three Bee",
+    "word": "finesse",
+    "accepted_spellings": [
+      "finesse"
+    ],
+    "part_of_speech": "noun",
+    "definition": "delicate skill : exquisite grace.",
+    "example_sentence": "The pianist played the delicate melody with remarkable finesse."
+  },
+  {
+    "number": 354,
+    "level": "Three Bee",
+    "word": "foliage",
+    "accepted_spellings": [
+      "foliage"
+    ],
+    "part_of_speech": "noun",
+    "definition": "leafage.",
+    "example_sentence": "Autumn foliage turns vibrant shades of orange and gold in October."
+  },
+  {
+    "number": 355,
+    "level": "Three Bee",
+    "word": "crocheted",
+    "accepted_spellings": [
+      "crocheted"
+    ],
+    "part_of_speech": "verb",
+    "definition": "made of needlework consisting of the interlocking of looped stitches formed with a single thread and a hooked needle.",
+    "example_sentence": "My grandmother crocheted a warm wool shawl for my birthday."
+  },
+  {
+    "number": 356,
+    "level": "Three Bee",
+    "word": "irrelevant",
+    "accepted_spellings": [
+      "irrelevant"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not applicable or pertinent.",
+    "example_sentence": "Leave out irrelevant details that do not support your main point."
+  },
+  {
+    "number": 357,
+    "level": "Three Bee",
+    "word": "curriculum",
+    "accepted_spellings": [
+      "curriculum"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the whole body of courses offered by an educational institution or one of its branches.",
+    "example_sentence": "Biology and chemistry are part of the high school science curriculum."
+  },
+  {
+    "number": 358,
+    "level": "Three Bee",
+    "word": "quizzically",
+    "accepted_spellings": [
+      "quizzically"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a questioning, curious manner.",
+    "example_sentence": "The puppy tilted its head quizzically at the strange squeaky toy."
+  },
+  {
+    "number": 359,
+    "level": "Three Bee",
+    "word": "apologetic",
+    "accepted_spellings": [
+      "apologetic"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "regretfully excusing or acknowledging.",
+    "example_sentence": "He offered an apologetic smile after accidentally bumping my elbow."
+  },
+  {
+    "number": 360,
+    "level": "Three Bee",
+    "word": "diplomatically",
+    "accepted_spellings": [
+      "diplomatically"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a manner employing tact and the effort to establish harmony and goodwill.",
+    "example_sentence": "The ambassador spoke diplomatically to calm tensions between nations."
+  },
+  {
+    "number": 361,
+    "level": "Three Bee",
+    "word": "enigmatic",
+    "accepted_spellings": [
+      "enigmatic"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "mysterious, puzzling.",
+    "example_sentence": "Critics praised the director's enigmatic and mysterious film ending."
+  },
+  {
+    "number": 362,
+    "level": "Three Bee",
+    "word": "increments",
+    "accepted_spellings": [
+      "increments"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "growths in size, number, or value.",
+    "example_sentence": "Measure the liquid in small increments of five milliliters."
+  },
+  {
+    "number": 363,
+    "level": "Three Bee",
+    "word": "Delaware",
+    "accepted_spellings": [
+      "Delaware"
+    ],
+    "part_of_speech": "geographical entry",
+    "definition": "state of the eastern U.S., capital Dover.",
+    "example_sentence": "Delaware was the first state to ratify the U.S. Constitution."
+  },
+  {
+    "number": 364,
+    "level": "Three Bee",
+    "word": "calibrate",
+    "accepted_spellings": [
+      "calibrate"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to adjust precisely for a particular function.",
+    "example_sentence": "Technicians calibrate lab scales daily to ensure exact readings."
+  },
+  {
+    "number": 365,
+    "level": "Three Bee",
+    "word": "hypothesis",
+    "accepted_spellings": [
+      "hypothesis"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a proposition tentatively assumed in order to draw out its logical or empirical consequences and so test its accord with facts that are known or may be determined.",
+    "example_sentence": "Students designed an experiment to test their hypothesis."
+  },
+  {
+    "number": 366,
+    "level": "Three Bee",
+    "word": "reassurance",
+    "accepted_spellings": [
+      "reassurance"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the action of inspiring anew with courage, spirit, or hope or the state of being so inspired.",
+    "example_sentence": "Her kind words of reassurance calmed my nerves before the audition."
+  },
+  {
+    "number": 367,
+    "level": "Three Bee",
+    "word": "undulating",
+    "accepted_spellings": [
+      "undulating"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "rising and falling in waves : fluctuating.",
+    "example_sentence": "Undulating hills rolled gently across the countryside."
+  },
+  {
+    "number": 368,
+    "level": "Three Bee",
+    "word": "credenza",
+    "accepted_spellings": [
+      "credenza"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a sideboard, buffet, or bookcase patterned after an elaborate cupboard of the Renaissance period; especially : one without legs whose base rests flat on the floor.",
+    "example_sentence": "Serving platters were stored inside the wooden dining room credenza."
+  },
+  {
+    "number": 369,
+    "level": "Three Bee",
+    "word": "comprehensible",
+    "accepted_spellings": [
+      "comprehensible"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "capable of being understood : intelligible, conceivable.",
+    "example_sentence": "Clear diagrams make complex topics easily comprehensible."
+  },
+  {
+    "number": 370,
+    "level": "Three Bee",
+    "word": "protectorate",
+    "accepted_spellings": [
+      "protectorate"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a territory that is controlled politically by a larger, more powerful state especially for foreign relations and defense.",
+    "example_sentence": "The island became a protectorate defended by a larger nation."
+  },
+  {
+    "number": 371,
+    "level": "Three Bee",
+    "word": "brazier",
+    "accepted_spellings": [
+      "brazier",
+      "brasier"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a cooking utensil in which the food to be cooked is exposed to the source of heat (as live coals or electricity) through a wire grill.",
+    "example_sentence": "Skewers of meat sizzled over hot coals on the metal brazier."
+  },
+  {
+    "number": 372,
+    "level": "Three Bee",
+    "word": "phenomenon",
+    "accepted_spellings": [
+      "phenomenon"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an exceptional, unusual, or abnormal thing or occurrence.",
+    "example_sentence": "A total solar eclipse is a rare astronomical phenomenon."
+  },
+  {
+    "number": 373,
+    "level": "Three Bee",
+    "word": "trenchant",
+    "accepted_spellings": [
+      "trenchant"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "sharply perceptive : penetrating.",
+    "example_sentence": "The journalist wrote a trenchant critique of the new policy."
+  },
+  {
+    "number": 374,
+    "level": "Three Bee",
+    "word": "pulmonary",
+    "accepted_spellings": [
+      "pulmonary"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of, relating to, or associated with the lungs.",
+    "example_sentence": "Doctors checked her pulmonary health after she recovered from pneumonia."
+  },
+  {
+    "number": 375,
+    "level": "Three Bee",
+    "word": "phantasmal",
+    "accepted_spellings": [
+      "phantasmal"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "like a figment of the imagination : illusive, spectral, unreal.",
+    "example_sentence": "Fog gave the old castle a phantasmal, dreamlike appearance."
+  },
+  {
+    "number": 376,
+    "level": "Three Bee",
+    "word": "alleviate",
+    "accepted_spellings": [
+      "alleviate"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to lighten : to lessen : to relieve.",
+    "example_sentence": "Ice packs help alleviate swelling after a sprained ankle."
+  },
+  {
+    "number": 377,
+    "level": "Three Bee",
+    "word": "despondent",
+    "accepted_spellings": [
+      "despondent"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "feeling extreme discouragement, dejection, or depression.",
+    "example_sentence": "Losing the final match left the team feeling despondent."
+  },
+  {
+    "number": 378,
+    "level": "Three Bee",
+    "word": "approximation",
+    "accepted_spellings": [
+      "approximation"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an approach especially to a correct estimate or to a given quantity.",
+    "example_sentence": "Three hundred is a close approximation of the crowd size."
+  },
+  {
+    "number": 379,
+    "level": "Three Bee",
+    "word": "arachnid",
+    "accepted_spellings": [
+      "arachnid"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one of a large class of arthropods including scorpions, spiders, and mites.",
+    "example_sentence": "A scorpion is an eight-legged arachnid related to spiders."
+  },
+  {
+    "number": 380,
+    "level": "Three Bee",
+    "word": "legation",
+    "accepted_spellings": [
+      "legation"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a diplomatic mission in a foreign country headed by a minister.",
+    "example_sentence": "Envoys worked at the foreign legation in the capital city."
+  },
+  {
+    "number": 381,
+    "level": "Three Bee",
+    "word": "echolocation",
+    "accepted_spellings": [
+      "echolocation"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a process of animal orientation and navigation that involves emission of high-frequency sounds that are reflected back from environing surfaces.",
+    "example_sentence": "Dolphins use echolocation to locate fish in murky ocean water."
+  },
+  {
+    "number": 382,
+    "level": "Three Bee",
+    "word": "censers",
+    "accepted_spellings": [
+      "censers"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "vessels for burning material used to produce a fragrant odor ; especially : such vessels swung on chains in a religious ritual.",
+    "example_sentence": "Brass censers filled the cathedral with fragrant incense smoke."
+  },
+  {
+    "number": 383,
+    "level": "Three Bee",
+    "word": "affinities",
+    "accepted_spellings": [
+      "affinities"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "attractions to or likings for something.",
+    "example_sentence": "Shared musical affinities quickly turned the roommates into friends."
+  },
+  {
+    "number": 384,
+    "level": "Three Bee",
+    "word": "diffidence",
+    "accepted_spellings": [
+      "diffidence"
+    ],
+    "part_of_speech": "noun",
+    "definition": "distrust of oneself or of one’s own powers : modest reserve.",
+    "example_sentence": "Out of diffidence, he hesitated to share his artwork with the class."
+  },
+  {
+    "number": 385,
+    "level": "Three Bee",
+    "word": "conflagration",
+    "accepted_spellings": [
+      "conflagration"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a large disastrous fire involving many buildings.",
+    "example_sentence": "Firefighters battled the massive conflagration for two days."
+  },
+  {
+    "number": 386,
+    "level": "Three Bee",
+    "word": "pathologically",
+    "accepted_spellings": [
+      "pathologically"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a diseased manner.",
+    "example_sentence": "Compulsive lying can become pathologically destructive over time."
+  },
+  {
+    "number": 387,
+    "level": "Three Bee",
+    "word": "embodiment",
+    "accepted_spellings": [
+      "embodiment"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a thing in which something (as a soul, idea, principle or type) is made concrete by expression in perceptible form : an incarnation.",
+    "example_sentence": "She is the true embodiment of kindness and sportsmanship."
+  },
+  {
+    "number": 388,
+    "level": "Three Bee",
+    "word": "butane",
+    "accepted_spellings": [
+      "butane"
+    ],
+    "part_of_speech": "noun",
+    "definition": "either of two flammable gaseous hydrocarbons obtained usually from petroleum or natural gas and occurring in gasoline and in liquefied petroleum gas.",
+    "example_sentence": "Campers fueled their portable stove with a small canister of butane."
+  },
+  {
+    "number": 389,
+    "level": "Three Bee",
+    "word": "thermotaxis",
+    "accepted_spellings": [
+      "thermotaxis"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the regulation of body temperature.",
+    "example_sentence": "Sweating and shivering are key parts of human thermotaxis."
+  },
+  {
+    "number": 390,
+    "level": "Three Bee",
+    "word": "glycerin",
+    "accepted_spellings": [
+      "glycerin",
+      "glycerine"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a sweet syrupy alcohol that is formed by fermentation of sugars, and used chiefly as a solvent and plasticizer, as a moistening agent, emollient, and lubricant, and as an emulsifying agent.",
+    "example_sentence": "Glycerin is added to many soaps and lotions to keep skin moist."
+  },
+  {
+    "number": 391,
+    "level": "Three Bee",
+    "word": "porpoises",
+    "accepted_spellings": [
+      "porpoises"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "small toothed whales that tend to live in a community rather than alone.",
+    "example_sentence": "A pod of porpoises swam alongside our ferry boat."
+  },
+  {
+    "number": 392,
+    "level": "Three Bee",
+    "word": "cataract",
+    "accepted_spellings": [
+      "cataract"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a clouding of the lens of the eye varying in degree from slight to complete opacity and obstructing the passage of light.",
+    "example_sentence": "Surgery can remove a cloudy cataract and restore clear vision."
+  },
+  {
+    "number": 393,
+    "level": "Three Bee",
+    "word": "inaugurate",
+    "accepted_spellings": [
+      "inaugurate"
+    ],
+    "part_of_speech": "verb",
+    "definition": "to introduce or induct into an office with suitable ceremonies or solemnities : to invest with power or authority in a formal manner.",
+    "example_sentence": "The university will inaugurate its new president next month."
+  },
+  {
+    "number": 394,
+    "level": "Three Bee",
+    "word": "alabaster",
+    "accepted_spellings": [
+      "alabaster"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "having a nearly white color and a surface that spreads out light.",
+    "example_sentence": "Smooth alabaster lamps cast a soft glow across the gallery."
+  },
+  {
+    "number": 395,
+    "level": "Three Bee",
+    "word": "psychological",
+    "accepted_spellings": [
+      "psychological"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "relating to, arising in, or acting through the mind especially in its affective or cognitive functions.",
+    "example_sentence": "Sports coaches often study psychological focus under pressure."
+  },
+  {
+    "number": 396,
+    "level": "Three Bee",
+    "word": "quiche",
+    "accepted_spellings": [
+      "quiche"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a baked custard pie usually having an added savory ingredient (as chopped ham, seafood, or vegetables).",
+    "example_sentence": "She baked a savory spinach and cheese quiche for brunch."
+  },
+  {
+    "number": 397,
+    "level": "Three Bee",
+    "word": "bioluminescence",
+    "accepted_spellings": [
+      "bioluminescence"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the emission of light from living organisms (such as fireflies, dinoflagellates, and bacteria).",
+    "example_sentence": "Fireflies produce bioluminescence to attract mates on summer nights."
+  },
+  {
+    "number": 398,
+    "level": "Three Bee",
+    "word": "arugula",
+    "accepted_spellings": [
+      "arugula"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a European annual herb with many leaves and whitish yellow flowers that is grown to use in salad.",
+    "example_sentence": "Peppery arugula leaves add great flavor to a fresh green salad."
+  },
+  {
+    "number": 399,
+    "level": "Three Bee",
+    "word": "assemblage",
+    "accepted_spellings": [
+      "assemblage"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a collection of individuals or of particular things : an aggregation.",
+    "example_sentence": "An assemblage of vintage cars lined the town square."
+  },
+  {
+    "number": 400,
+    "level": "Three Bee",
+    "word": "euphemism",
+    "accepted_spellings": [
+      "euphemism"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a polite, tactful, or less explicit term used to avoid the direct naming of an unpleasant, painful, or frightening reality.",
+    "example_sentence": "\"Passed away\" is a gentle euphemism for died."
+  },
+  {
+    "number": 401,
+    "level": "Three Bee",
+    "word": "chickadee",
+    "accepted_spellings": [
+      "chickadee"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any of several small, crestless American birds usually having the crown of the head darker than the body plumage.",
+    "example_sentence": "A black-capped chickadee perched on the backyard bird feeder."
+  },
+  {
+    "number": 402,
+    "level": "Three Bee",
+    "word": "vibrometer",
+    "accepted_spellings": [
+      "vibrometer"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an instrument to observe, measure, and record quivering or trembling motion.",
+    "example_sentence": "Engineers used a vibrometer to measure tremors in the bridge."
+  },
+  {
+    "number": 403,
+    "level": "Three Bee",
+    "word": "leprosy",
+    "accepted_spellings": [
+      "leprosy"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a chronic disease characterized by the formation of nodules on the surface of the body that are accompanied by loss of sensation followed sooner or later by involvement of nerves.",
+    "example_sentence": "Modern antibiotics can completely cure leprosy when caught early."
+  },
+  {
+    "number": 404,
+    "level": "Three Bee",
+    "word": "acolyte",
+    "accepted_spellings": [
+      "acolyte"
+    ],
+    "part_of_speech": "noun",
+    "definition": "one who attends or assists : a follower.",
+    "example_sentence": "A young acolyte lit the altar candles before the ceremony began."
+  },
+  {
+    "number": 405,
+    "level": "Three Bee",
+    "word": "asymmetric",
+    "accepted_spellings": [
+      "asymmetric"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not characterized by balanced proportions.",
+    "example_sentence": "The modern sculpture had an asymmetric shape with one tall side."
+  },
+  {
+    "number": 406,
+    "level": "Three Bee",
+    "word": "mayonnaise",
+    "accepted_spellings": [
+      "mayonnaise"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a semisolid dressing made by emulsifying a mixture of raw eggs or egg yolks, vegetable oil, and vinegar or lemon juice usually together with salt and condiments.",
+    "example_sentence": "Spread a thin layer of mayonnaise on the toasted bread."
+  },
+  {
+    "number": 407,
+    "level": "Three Bee",
+    "word": "eureka",
+    "accepted_spellings": [
+      "eureka"
+    ],
+    "part_of_speech": "interjection",
+    "definition": "– used to express triumph concerning a discovery.",
+    "example_sentence": "\"Eureka!\" shouted the scientist when the formula finally worked."
+  },
+  {
+    "number": 408,
+    "level": "Three Bee",
+    "word": "innocuous",
+    "accepted_spellings": [
+      "innocuous"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "not likely to arouse hostility or give offense : inoffensive.",
+    "example_sentence": "His innocuous joke was meant to make everyone feel welcome."
+  },
+  {
+    "number": 409,
+    "level": "Three Bee",
+    "word": "shar-pei",
+    "accepted_spellings": [
+      "shar-pei"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any of an ancient breed of dogs originating in China that have loose wrinkled skin especially when young, a short bristly coat, blue-black tongue, and wide blunt muzzle.",
+    "example_sentence": "A shar-pei puppy has deep wrinkles and a blue-black tongue."
+  },
+  {
+    "number": 410,
+    "level": "Three Bee",
+    "word": "sputum",
+    "accepted_spellings": [
+      "sputum"
+    ],
+    "part_of_speech": "noun",
+    "definition": "something spit out and usually consisting of saliva with or without mucus or other materials from the respiratory passages.",
+    "example_sentence": "Doctors tested a sample of sputum to diagnose the lung infection."
+  },
+  {
+    "number": 411,
+    "level": "Three Bee",
+    "word": "annelids",
+    "accepted_spellings": [
+      "annelids"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "animals such as earthworms and leeches.",
+    "example_sentence": "Earthworms are segmented annelids that enrich garden soil."
+  },
+  {
+    "number": 412,
+    "level": "Three Bee",
+    "word": "Tripoli",
+    "accepted_spellings": [
+      "Tripoli"
+    ],
+    "part_of_speech": "noun",
+    "definition": "capital city and port on the Mediterranean Sea in northwestern Libya.",
+    "example_sentence": "Tripoli is a historic port city on the coast of Libya."
+  },
+  {
+    "number": 413,
+    "level": "Three Bee",
+    "word": "endothermy",
+    "accepted_spellings": [
+      "endothermy"
+    ],
+    "part_of_speech": "noun",
+    "definition": "physiological regulation of body temperature by metabolic means; especially : the property or state of being warm-blooded.",
+    "example_sentence": "Endothermy allows mammals and birds to stay warm in cold climates."
+  },
+  {
+    "number": 414,
+    "level": "Three Bee",
+    "word": "cerulean",
+    "accepted_spellings": [
+      "cerulean"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "somewhat resembling the blue of the sky.",
+    "example_sentence": "Clear tropical water glowed a brilliant cerulean blue."
+  },
+  {
+    "number": 415,
+    "level": "Three Bee",
+    "word": "kerosene",
+    "accepted_spellings": [
+      "kerosene",
+      "kerosine"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a flammable hydrocarbon oil usually obtained by distillation of petroleum and used as a fuel, solvent, and thinner.",
+    "example_sentence": "Old lanterns burned kerosene to provide light before electricity."
+  },
+  {
+    "number": 416,
+    "level": "Three Bee",
+    "word": "neurological",
+    "accepted_spellings": [
+      "neurological"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of or relating to the scientific study of the nervous system.",
+    "example_sentence": "Doctors ordered neurological tests to check her nerve reflexes."
+  },
+  {
+    "number": 417,
+    "level": "Three Bee",
+    "word": "éclair",
+    "accepted_spellings": [
+      "éclair"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a usually chocolate-frosted oblong cream puff with whipped cream or custard filling.",
+    "example_sentence": "She ordered a chocolate-glazed éclair filled with vanilla custard."
+  },
+  {
+    "number": 418,
+    "level": "Three Bee",
+    "word": "cul-de-sac",
+    "accepted_spellings": [
+      "cul-de-sac"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a street or passage closed at one end.",
+    "example_sentence": "Children rode bikes safely in the quiet cul-de-sac at the end of the street."
+  },
+  {
+    "number": 419,
+    "level": "Three Bee",
+    "word": "Pennsylvania",
+    "accepted_spellings": [
+      "Pennsylvania"
+    ],
+    "part_of_speech": "geographical entry",
+    "definition": "state in the northeastern U.S. that has the Delaware River as its eastern border and borders on Lake Erie in the northwest.",
+    "example_sentence": "Philadelphia and Pittsburgh are major cities in Pennsylvania."
+  },
+  {
+    "number": 420,
+    "level": "Three Bee",
+    "word": "mysticetes",
+    "accepted_spellings": [
+      "mysticetes"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "large whales typically of colder waters that lack teeth but have baleen plates in the upper jaw which are used to filter chiefly small crustaceans (such as krill) out of large quantities of seawater.",
+    "example_sentence": "Humpback whales are mysticetes that filter krill through baleen plates."
+  },
+  {
+    "number": 421,
+    "level": "Three Bee",
+    "word": "irascibility",
+    "accepted_spellings": [
+      "irascibility"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the quality or state of having or showing a disposition to be easily enraged.",
+    "example_sentence": "His irascibility made coworkers nervous whenever plans changed."
+  },
+  {
+    "number": 422,
+    "level": "Three Bee",
+    "word": "electrolytes",
+    "accepted_spellings": [
+      "electrolytes"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "substances (as acids, bases, or salts) that when dissolved in a suitable solvent (as water) or when fused become ionic conductors.",
+    "example_sentence": "Sports drinks help replace electrolytes lost through heavy sweating."
+  },
+  {
+    "number": 423,
+    "level": "Three Bee",
+    "word": "ampulla",
+    "accepted_spellings": [
+      "ampulla"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a vessel in which holy oil is kept.",
+    "example_sentence": "The priest poured sacred oil from a glass ampulla."
+  },
+  {
+    "number": 424,
+    "level": "Three Bee",
+    "word": "Eritrea",
+    "accepted_spellings": [
+      "Eritrea"
+    ],
+    "part_of_speech": "geographical entry",
+    "definition": "country of northeastern Africa; became part of Ethiopia in 1962 and then became independent in 1993.",
+    "example_sentence": "Eritrea lies along the Red Sea coast in northeastern Africa."
+  },
+  {
+    "number": 425,
+    "level": "Three Bee",
+    "word": "a cappella",
+    "accepted_spellings": [
+      "a cappella"
+    ],
+    "part_of_speech": "adverb",
+    "definition": "in a style marked by the absence of instrumental accompaniment.",
+    "example_sentence": "The choir performed the song a cappella without any instruments."
+  },
+  {
+    "number": 426,
+    "level": "Three Bee",
+    "word": "ototoxic",
+    "accepted_spellings": [
+      "ototoxic"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "producing, involving, or being adverse effects on organs or nerves involved in hearing or balance.",
+    "example_sentence": "Doctors monitor high doses of certain drugs for ototoxic side effects."
+  },
+  {
+    "number": 427,
+    "level": "Three Bee",
+    "word": "sensilla",
+    "accepted_spellings": [
+      "sensilla"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "simple epithelial sense organs composed of one or a few cells with a nerve connection and usually taking the form of a spine, plate, rod, cone, or peg.",
+    "example_sentence": "Insects detect touch and chemicals using tiny sensilla on their antennae."
+  },
+  {
+    "number": 428,
+    "level": "Three Bee",
+    "word": "forsythia",
+    "accepted_spellings": [
+      "forsythia"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any plant of a small genus of ornamental shrubs with opposite leaves and bright yellow bell-shaped flowers which appear before the leaves in early spring.",
+    "example_sentence": "Bright yellow forsythia bushes are among the first shrubs to bloom in spring."
+  },
+  {
+    "number": 429,
+    "level": "Three Bee",
+    "word": "Amharic",
+    "accepted_spellings": [
+      "Amharic"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the Semitic language that is the official language of Ethiopia.",
+    "example_sentence": "Amharic is the official working language of Ethiopia."
+  },
+  {
+    "number": 430,
+    "level": "Three Bee",
+    "word": "Aphrodite",
+    "accepted_spellings": [
+      "Aphrodite"
+    ],
+    "part_of_speech": "noun",
+    "definition": "the Greek goddess of love and beauty.",
+    "example_sentence": "In Greek mythology, Aphrodite was the goddess of love and beauty."
+  },
+  {
+    "number": 431,
+    "level": "Three Bee",
+    "word": "eponymous",
+    "accepted_spellings": [
+      "eponymous"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "bearing the name of, being, or relating to one for whom or which something is named.",
+    "example_sentence": "The band's eponymous debut album shared the group's own name."
+  },
+  {
+    "number": 432,
+    "level": "Three Bee",
+    "word": "salicylic acid",
+    "accepted_spellings": [
+      "salicylic acid"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a crystalline phenolic acid found in many plants that is used especially in making pharmaceuticals and dyes, and as an antiseptic and disinfectant especially in treating skin diseases.",
+    "example_sentence": "Many acne cleansers contain salicylic acid to clear clogged pores."
+  },
+  {
+    "number": 433,
+    "level": "Three Bee",
+    "word": "Gloucester",
+    "accepted_spellings": [
+      "Gloucester"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a hard cheese resembling derby.",
+    "example_sentence": "Double Gloucester is a traditional firm cheese from England."
+  },
+  {
+    "number": 434,
+    "level": "Three Bee",
+    "word": "bogong moth",
+    "accepted_spellings": [
+      "bogong moth"
+    ],
+    "part_of_speech": "noun",
+    "definition": "an Australian moth that is made into a paste and eaten by the aborigines when the moths estivate in huge clusters in rocky mountains.",
+    "example_sentence": "Thousands of bogong moth insects migrate to Australian mountain caves."
+  },
+  {
+    "number": 435,
+    "level": "Three Bee",
+    "word": "Presbyterian",
+    "accepted_spellings": [
+      "Presbyterian"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "relating to a Protestant Christian church that is governed by a graded system of representative ecclesiastical bodies and is traditionally Calvinistic in doctrine.",
+    "example_sentence": "They attended Sunday service at the historic Presbyterian church."
+  },
+  {
+    "number": 436,
+    "level": "Three Bee",
+    "word": "stomatopods",
+    "accepted_spellings": [
+      "stomatopods"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "crustaceans that burrow in mud or beneath stones in shallow water along the seashore.",
+    "example_sentence": "Mantis shrimp are colorful stomatopods with powerful claws."
+  },
+  {
+    "number": 437,
+    "level": "Three Bee",
+    "word": "prosciutto",
+    "accepted_spellings": [
+      "prosciutto"
+    ],
+    "part_of_speech": "noun",
+    "definition": "dry-cured spiced ham.",
+    "example_sentence": "Thin slices of Italian prosciutto were served with ripe melon."
+  },
+  {
+    "number": 438,
+    "level": "Three Bee",
+    "word": "yakuza",
+    "accepted_spellings": [
+      "yakuza"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a Japanese member of a gang of criminals.",
+    "example_sentence": "Crime thrillers in Japan often depict members of the yakuza."
+  },
+  {
+    "number": 439,
+    "level": "Three Bee",
+    "word": "Sierra Leone",
+    "accepted_spellings": [
+      "Sierra Leone"
+    ],
+    "part_of_speech": "geographical entry",
+    "definition": "country in western Africa on the Atlantic.",
+    "example_sentence": "Freetown is the coastal capital of Sierra Leone."
+  },
+  {
+    "number": 440,
+    "level": "Three Bee",
+    "word": "frankincense",
+    "accepted_spellings": [
+      "frankincense"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a gum resin containing oil obtained from East African or Arabian trees, valued in ancient times in worship and for embalming and scenting, and still an important resin used to produce a fragrant odor when burned.",
+    "example_sentence": "Fragrant frankincense resin was burned during the ancient ceremony."
+  },
+  {
+    "number": 441,
+    "level": "Three Bee",
+    "word": "chitinous",
+    "accepted_spellings": [
+      "chitinous"
+    ],
+    "part_of_speech": "adjective",
+    "definition": "of or like a substance that forms part of the hard outer covering of insects, crustaceans, and some other invertebrates.",
+    "example_sentence": "Beetles have a tough chitinous outer shell for protection."
+  },
+  {
+    "number": 442,
+    "level": "Three Bee",
+    "word": "Krio",
+    "accepted_spellings": [
+      "Krio"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a pidgin English spoken in Sierra Leone.",
+    "example_sentence": "Krio is widely spoken across communities in Sierra Leone."
+  },
+  {
+    "number": 443,
+    "level": "Three Bee",
+    "word": "vibrissae",
+    "accepted_spellings": [
+      "vibrissae"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "the stiff hairs that grow about the nostrils or on other parts of the face in many mammals (as the whiskers of a cat or the hairs of the nostrils of humans).",
+    "example_sentence": "A cat's sensitive vibrissae help it judge narrow spaces in the dark."
+  },
+  {
+    "number": 444,
+    "level": "Three Bee",
+    "word": "solenodon",
+    "accepted_spellings": [
+      "solenodon"
+    ],
+    "part_of_speech": "noun",
+    "definition": "any mammal of a small genus of rare insectivorous mammals of Cuba and Haiti that are nearly two feet long and have a long snout, hard fur, and a long scaly tail.",
+    "example_sentence": "The rare solenodon uses its long snout to hunt insects at night."
+  },
+  {
+    "number": 445,
+    "level": "Three Bee",
+    "word": "trichobothria",
+    "accepted_spellings": [
+      "trichobothria"
+    ],
+    "part_of_speech": "plural noun",
+    "definition": "sensory hairs on an arthropod or other invertebrate.",
+    "example_sentence": "Spiders sense tiny air currents through fine trichobothria on their legs."
+  },
+  {
+    "number": 446,
+    "level": "Three Bee",
+    "word": "Addis Ababa",
+    "accepted_spellings": [
+      "Addis Ababa"
+    ],
+    "part_of_speech": "geographical entry",
+    "definition": "city and national capital, central Ethiopia.",
+    "example_sentence": "Addis Ababa sits high in the central highlands of Ethiopia."
+  },
+  {
+    "number": 447,
+    "level": "Three Bee",
+    "word": "Bildungsroman",
+    "accepted_spellings": [
+      "Bildungsroman"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a novel about the usually early development or spiritual education of the main character.",
+    "example_sentence": "The novel is a classic Bildungsroman following a young artist's growth."
+  },
+  {
+    "number": 448,
+    "level": "Three Bee",
+    "word": "lactobacillus",
+    "accepted_spellings": [
+      "lactobacillus"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a bacterium of a genus of lactic-acid-forming bacteria.",
+    "example_sentence": "Yogurt contains beneficial lactobacillus bacteria that aid digestion."
+  },
+  {
+    "number": 449,
+    "level": "Three Bee",
+    "word": "Cappadocia",
+    "accepted_spellings": [
+      "Cappadocia"
+    ],
+    "part_of_speech": "geographical entry",
+    "definition": "ancient district of eastern Asia Minor chiefly in the valley of the upper Kızıl Irmak in modern Turkey.",
+    "example_sentence": "Hot air balloons drift over the rock formations of Cappadocia at sunrise."
+  },
+  {
+    "number": 450,
+    "level": "Three Bee",
+    "word": "spes phthisica",
+    "accepted_spellings": [
+      "spes phthisica"
+    ],
+    "part_of_speech": "noun",
+    "definition": "a state of euphoria believed to occur in patients with pulmonary tuberculosis.",
+    "example_sentence": "Early physicians wrote about spes phthisica in tuberculosis patients."
+  }
+]
