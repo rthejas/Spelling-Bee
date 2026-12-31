@@ -5161,6 +5161,14 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
+  // Start the WebPort loader before initializing the game so startup failures
+  // cannot leave the loading screen frozen at 0%.
+  const webportLoader=$('webport-loader'),webportFill=$('webport-loader-fill'),webportPercent=$('webport-loader-percent'),webportCopy=$('webport-loader-copy');
+  let webportProgress=4;
+  webportFill.style.width=webportProgress+'%';webportPercent.textContent=webportProgress+'%';
+  const webportTicker=setInterval(()=>{webportProgress=Math.min(92,webportProgress+Math.max(1,Math.round((92-webportProgress)*.1)));webportFill.style.width=webportProgress+'%';webportPercent.textContent=webportProgress+'%';},120);
+  window.addEventListener('error',()=>{clearInterval(webportTicker);webportCopy.textContent='The game could not start. Please reload this page.';webportPercent.textContent='Startup error';webportFill.style.width='100%';webportFill.style.background='#b42318';});
+  window.addEventListener('unhandledrejection',()=>{clearInterval(webportTicker);webportCopy.textContent='The game could not start. Please reload this page.';webportPercent.textContent='Startup error';webportFill.style.width='100%';webportFill.style.background='#b42318';});
   const data = JSON.parse($('bee-data').textContent);
   const levels = {'One Bee':[1,150],'Two Bee':[151,300],'Three Bee':[301,450]};
   let tier='One Bee', mode='practice', words=[], index=0, reveal=false, reviewMode=false, quizActive=false, wordCount=25, randomizeWords=false, savedWordCount=25, savedRandomizeWords=false;
@@ -5347,15 +5355,12 @@
   $('mode-controls').dataset.currentMode='practice';syncModeControls();words=levelWords(tier);saveModeState('practice');updateStats();render();
   $('status').textContent='Ready — all 450 words and example sentences are built in.';
 
-  const webportLoader=$('webport-loader'),webportFill=$('webport-loader-fill'),webportPercent=$('webport-loader-percent'),webportCopy=$('webport-loader-copy');
-  let webportProgress=0;
-  const webportTicker=setInterval(()=>{webportProgress=Math.min(92,webportProgress+Math.max(1,Math.round((92-webportProgress)*.12)));webportFill.style.width=webportProgress+'%';webportPercent.textContent=webportProgress+'%';},90);
   $('webport-save').addEventListener('click',()=>{saveHive();try{localStorage.setItem(STORE_KEY,JSON.stringify(hiveState));toast('💾 Progress saved on this device!');}catch(e){toast('Unable to save progress in this browser.');}});
   $('webport-fullscreen').addEventListener('click',async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen();$('webport-fullscreen').textContent='⛶ Exit fullscreen';}else{await document.exitFullscreen();$('webport-fullscreen').textContent='⛶ Fullscreen';}}catch(e){toast('Fullscreen is not available in this browser.');}});
   document.addEventListener('fullscreenchange',()=>{$('webport-fullscreen').textContent=document.fullscreenElement?'⛶ Exit fullscreen':'⛶ Fullscreen';});
   $('webport-reset').addEventListener('click',()=>{if(!confirm('Reset all saved Spelling Bee progress, Honeygems, achievements, and cosmetics on this device? This cannot be undone.'))return;try{localStorage.removeItem(STORE_KEY);}catch(e){}location.reload();});
   webportCopy.textContent='Your words and saved hive data are ready.';
-  clearInterval(webportTicker);webportFill.style.width='100%';webportPercent.textContent='100%';
+  clearInterval(webportTicker);webportProgress=100;webportFill.style.width='100%';webportPercent.textContent='100%';
   setTimeout(()=>webportLoader.classList.add('done'),350);
 
 })();
