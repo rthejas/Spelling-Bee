@@ -5237,11 +5237,11 @@
     $('part-of-speech').textContent=e.part_of_speech;$('definition').textContent=e.definition;
     $('example').textContent=mode==='test'?maskedExample(e):e.example_sentence;
     $('accepted-spellings').textContent=mode==='practice'?'':(e.accepted_spellings.length>1?'Accepted spelling alternatives: '+e.accepted_spellings.slice(1).join(', '):'');
-    $('info-grid').classList.toggle('hidden',mode==='practice'&&reveal);$('practice-spelling-side').classList.toggle('hidden',mode!=='practice'||!reveal);$('flip-card').classList.toggle('hidden',mode!=='practice');$('flip-card').textContent=reveal?'↩ Flip back · Show information':'↪ Flip to spelling quiz';$('flashcard-tip').classList.toggle('hidden',mode!=='practice');$('answer-panel').classList.toggle('hidden',mode==='practice'&&!reveal);$('answer-label').textContent=mode==='practice'?'Spell the word you heard':'Type the spelling you heard';$('answer').placeholder=mode==='practice'?'Type the word…':'Type your answer…';$('skip').classList.toggle('hidden',tier==='Infinity');$('random').classList.toggle('hidden',mode==='practice'||tier==='Infinity');
+    $('info-grid').classList.toggle('hidden',mode==='practice'&&reveal);$('practice-spelling-side').classList.toggle('hidden',mode!=='practice'||!reveal);$('flip-card').classList.toggle('hidden',mode!=='practice');$('flip-card').textContent=reveal?'↩ Flip back · Show information':'↪ Flip to spelling quiz';$('flashcard-tip').classList.toggle('hidden',mode!=='practice');$('answer-panel').classList.toggle('hidden',mode==='practice'&&!reveal);$('answer-label').textContent=mode==='practice'?'Spell the word you heard':'Type the spelling you heard';$('answer').placeholder=mode==='practice'?'Type the word…':'Type your answer…';$('skip').classList.toggle('hidden',tier==='Infinity');$('random')?.classList.toggle('hidden',mode==='practice'||tier==='Infinity');
     $('answer').value=previous?.answer??'';$('answer').disabled=!!previous;$('check-answer').disabled=!!previous;
     $('feedback').classList.add('hidden');if(previous&&previous.mode===viewMode)showFeedback(previous,e);
     $('audio-status').textContent=previous?'This word has already been checked.':'Press the speaker to hear the announcer.';$('practice-audio-status').textContent=previous?'This word has already been checked.':'Press Hear the word to listen.';
-    $('toggle-word').classList.add('hidden');
+    $('toggle-word')?.classList.add('hidden');
     $('repeat-word').textContent='↻ Word';
     renderSearch();
   }
