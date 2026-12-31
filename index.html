@@ -5230,7 +5230,7 @@
     const viewMode=mode;const e=current();if(!e)return;stopSpeech();
     $('word-stage').classList.toggle('hidden',mode==='practice');$('navgrid').classList.remove('hidden');$('practice-quiz').classList.add('hidden');$('practice-spelling-side').classList.add('hidden');
     const previous=getAttempt(viewMode,e.number);reveal=!!previous?.skipped;$('skip').disabled=!!previous;$('practice-revealed-word').textContent=reveal?e.word:'';$('practice-revealed-word').classList.toggle('hidden',!reveal);
-    $('level-tag').textContent=tier==='Infinity'?'♾️ INFINITY':tier.toUpperCase();$('position').textContent='Word '+(index+1)+' of '+words.length;$('previous').disabled=index===0;$('next').disabled=!previous;
+    $('level-tag').textContent=tier==='Infinity'?'♾️ INFINITY':tier.toUpperCase();$('position').textContent='Word '+(index+1)+' of '+words.length;$('next').disabled=!previous;
     $('list-progress').style.width=((index+1)/words.length*100)+'%';
     $('mode-description').textContent=mode==='practice'?'Practice mode: study the information on one side, then flip over to spell one word.':'Test mode: the spelling is hidden. Listen to the announcer, then type the word.';
     $('word-label').textContent=mode==='practice'?'Study this word':(reveal?'Correct spelling':'Listen carefully and spell');
