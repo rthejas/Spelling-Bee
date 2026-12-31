@@ -5167,8 +5167,9 @@
   let webportProgress=4;
   webportFill.style.width=webportProgress+'%';webportPercent.textContent=webportProgress+'%';
   const webportTicker=setInterval(()=>{webportProgress=Math.min(92,webportProgress+Math.max(1,Math.round((92-webportProgress)*.1)));webportFill.style.width=webportProgress+'%';webportPercent.textContent=webportProgress+'%';},120);
-  window.addEventListener('error',()=>{clearInterval(webportTicker);webportCopy.textContent='The game could not start. Please reload this page.';webportPercent.textContent='Startup error';webportFill.style.width='100%';webportFill.style.background='#b42318';});
-  window.addEventListener('unhandledrejection',()=>{clearInterval(webportTicker);webportCopy.textContent='The game could not start. Please reload this page.';webportPercent.textContent='Startup error';webportFill.style.width='100%';webportFill.style.background='#b42318';});
+  const showStartupError=detail=>{clearInterval(webportTicker);webportCopy.textContent='Startup error: '+String(detail||'Unknown error').slice(0,220);webportPercent.textContent='Startup error';webportFill.style.width='100%';webportFill.style.background='#b42318';console.error('Spelling Bee startup failure:',detail);};
+  window.addEventListener('error',event=>showStartupError(event.message||event.error?.stack||'Script error'));
+  window.addEventListener('unhandledrejection',event=>showStartupError(event.reason?.stack||event.reason?.message||event.reason||'Unhandled promise rejection'));
   const data = JSON.parse($('bee-data').textContent);
   const levels = {'One Bee':[1,150],'Two Bee':[151,300],'Three Bee':[301,450]};
   let tier='One Bee', mode='practice', words=[], index=0, reveal=false, reviewMode=false, quizActive=false, wordCount=25, randomizeWords=false, savedWordCount=25, savedRandomizeWords=false;
