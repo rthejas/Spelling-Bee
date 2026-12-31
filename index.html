@@ -5289,7 +5289,7 @@
     const modeKey=mode, e=current();if(!e||hasAttempt(modeKey,e.number))return;
     const value=normalize($('answer').value);if(!value){$('answer').focus();return;}
     const ok=e.accepted_spellings.some(x=>normalize(x)===value);const result={word:e.word,answer:$('answer').value.trim(),ok};recordAttempt(modeKey,e,result);if(ok)rewardCorrect(e);else hiveState.streak=0;saveHive();
-    $('answer').disabled=true;$('check-answer').disabled=true;if(!ok){$('skip').disabled=true;$('next').disabled=false;}showFeedback(result,e);updateStats();
+    $('answer').disabled=true;$('check-answer').disabled=true;$('skip').disabled=true;$('next').disabled=false;showFeedback(result,e);updateStats();
   }
   function next(){const e=current();if(!e||!hasAttempt(mode,e.number))return;if(index<words.length-1){index++;render();}else if(mode==='practice'&&!reviewMode){finishRoundAwards();startPracticeQuiz();}else if(tier==='Infinity'){finishRoundAwards();$('audio-status').textContent='🎉 Infinity complete! You have reached all 450 words in this random round.';$('next').disabled=true;}else{finishRoundAwards();$('audio-status').textContent='You reached the end of this list. Reset or review missed words to continue.';}}
   function move(delta){index=Math.max(0,Math.min(words.length-1,index+delta));render();}
