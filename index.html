@@ -5193,6 +5193,18 @@
   const answerLedger={practice:Object.create(null),test:Object.create(null)};
   function selectedMode(){return mode;}
   function syncModeSelection(){$('mode-controls').dataset.currentMode=mode;$('mode-controls').querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));}
+  function saveModeState(modeKey){
+    const state=modeStores[modeKey];if(!state)return;
+    state.words=words.slice();state.index=index;state.reveal=reveal;state.reviewMode=reviewMode;
+    state.quizActive=quizActive;state.quizAnswers={...quizAnswers};state.quizQuestions=quizQuestions.slice();state.initialized=true;
+  }
+  function loadModeState(modeKey){
+    const state=modeStores[modeKey];if(!state)return;
+    if(!state.initialized){state.words=levelWords(tier);state.index=0;state.reveal=false;state.reviewMode=false;state.quizActive=false;state.quizAnswers={};state.quizQuestions=[];state.initialized=true;}
+    words=state.words.slice();index=Math.max(0,Math.min(state.index,Math.max(0,words.length-1)));
+    reveal=state.reveal;reviewMode=state.reviewMode;quizActive=state.quizActive;
+    quizAnswers={...state.quizAnswers};quizQuestions=state.quizQuestions.slice();
+  }
   function syncModeControls(){
     $('tier-controls').querySelectorAll('[data-tier]').forEach(b=>b.classList.toggle('active',b.dataset.tier===tier));
     const count=$('word-count'),randomize=$('randomize-toggle'),infinity=tier==='Infinity';
