@@ -5193,6 +5193,15 @@
   const answerLedger={practice:Object.create(null),test:Object.create(null)};
   function selectedMode(){return mode;}
   function syncModeSelection(){$('mode-controls').dataset.currentMode=mode;$('mode-controls').querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));}
+  function syncModeControls(){
+    $('tier-controls').querySelectorAll('[data-tier]').forEach(b=>b.classList.toggle('active',b.dataset.tier===tier));
+    const count=$('word-count'),randomize=$('randomize-toggle'),infinity=tier==='Infinity';
+    count.value=String(infinity?450:wordCount);
+    count.disabled=infinity;
+    randomize.disabled=infinity;
+    randomize.setAttribute('aria-pressed',String(infinity||randomizeWords));
+    randomize.textContent=infinity?'🔀 Randomize':(randomizeWords?'↕ Sequential':'🔀 Randomize');
+  }
   function getAttempt(modeKey,number){return answerLedger[modeKey][String(number)]||null;}
   function hasAttempt(modeKey,number){return Object.prototype.hasOwnProperty.call(answerLedger[modeKey],String(number));}
   function getAttemptValues(modeKey){return Object.values(answerLedger[modeKey]);}
